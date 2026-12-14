@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Icona original de «Xifres i camells»: un camell sobre una fitxa de número. Feta amb Claude, 14/12/2026. -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#4361EE"/>
+  <!-- terra -->
+  <rect x="64" y="404" width="384" height="22" rx="11" fill="#FFB703"/>
+  <!-- camell (blanc) -->
+  <g fill="#FFFFFF">
+    <!-- cos i gepes -->
+    <path d="M118 300
+             C118 250 140 222 170 222
+             C182 170 238 170 250 222
+             C262 176 314 176 326 226
+             C350 232 364 256 364 286
+             L364 312 C364 324 356 332 344 332 L138 332 C126 332 118 324 118 312 Z"/>
+    <!-- coll i cap -->
+    <path d="M338 262 C356 230 366 196 372 166 C375 150 386 140 402 140 L428 140
+             C444 140 452 152 448 166 L444 178 C441 186 434 190 426 190 L404 190
+             C396 220 384 256 364 290 Z"/>
+    <!-- orella -->
+    <rect x="398" y="124" width="14" height="24" rx="7"/>
+    <!-- cua -->
+    <path d="M122 262 C104 270 98 288 102 306 L112 304 C110 292 114 280 124 276 Z"/>
+    <!-- potes -->
+    <rect x="146" y="318" width="24" height="90" rx="12"/>
+    <rect x="186" y="318" width="24" height="90" rx="12"/>
+    <rect x="292" y="318" width="24" height="90" rx="12"/>
+    <rect x="330" y="318" width="24" height="90" rx="12"/>
+  </g>
+  <!-- ull -->
+  <circle cx="420" cy="160" r="7" fill="#4361EE"/>
+  <!-- fitxa amb el signe més, a dalt a l'esquerra -->
+  <rect x="64" y="64" width="112" height="112" rx="28" fill="#FB8500"/>
+  <rect x="108" y="86" width="24" height="68" rx="6" fill="#FFFFFF"/>
+  <rect x="86" y="108" width="68" height="24" rx="6" fill="#FFFFFF"/>
+</svg>

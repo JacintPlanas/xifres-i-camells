@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xifres i camells</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAq80lEQVR42u19eXhc1Xn37z3n3DurNq+sZjMGDAY77IuRbEMgEAgkCBICYUlSmoQ0H09CaZu2Qmm+LkmafAlpkn4lLKZfmyKyAAXCZmsIm9kaNgcwiyE24F3LrPfec97vjzsjS7ZszUiakUY+v+cZZEZzNXd59xWwsLCwsLCwsNjjQPV3ykz2sU1qkmLLAONE6B0doNWrQRs3hueZSkHX2w3e09DefqfcOL+dZq0GA13o6mo3k/mZTS4G6GDR2g3R1gbT2Ulm+M90iNa1N7pIbFSxXimChLAaYQKhMoY1TdeyZU3w25vmFYZ/ZCy6u7tFqq3NYFfPdY9lAGZqbeuWqe42DdouKc4++41IsNeMeZB0KBtzNBMOgqF9QTydgGYwxRjsACQtGU7oA9QgKhBzhoEtIPEhsXkHEC+ToJf8aNNrqZ9QerCQa18N6urCpNAME8YAHR0sVq8GdXWRLr330c/3zNWEpWRoqTHB8QAOdNxGARIgIhgTAKzBbMBsAFhraHJIUUL4jCRIKAACgIH2M2A264jE0yzoYQH98MM3t7xTOq61lVWqG0ME35RngPb2O2XX/HYuqcKl12zelzzxKQIuZOBk5TZFAIbRBRjtgWE0gRhgMEBgEA267xaTQQmUdHn4nAhgBohAQgiXhIoCAAIvnQOhmxh3+LHCvamfzE6HNMFyojQC1dK+7wBQsu2XXdlzPJH4Uya+UDnJFmYNHWTBrHUxlkBF0WLJvL6ZwzAxAwCRlFIlQARoP/8mwLf6OndL6vbZH25nhO0WwRRhAKb2dojShZ1x1dbTGOJ6IjpPOknSfhqGA108GWEJfkpzAzNgAEDKiJQqjsDr3yBI3mTkhh8/8n8P6d1RUNY1A3R0sChdyJKrNx0mKfI3AH1WqigCrw8MaEv0eywrGAIMSUdJpwHa73+bDXc+emvT8tA/WKlSqSVB3TJASZ21trKSB/V+XUj5V1LFG4NCDzPBkI3eWBQ5gcFGqpgUwoXW+fs0m6+vvKXp9VCAgqvpG1A1TZ7Wyz44Srnxnzluw6mB1wfDgSYIS/gWw2oEENhxm6T2c73GeDesuG36v+5oSUxyBmACAyDiZVduvlrI6P8h6TZorz8AQVpTx6IMn1kL4Uipkgi8/jsS5H/lnltm9lfLQRbjae+HsZsb6Yyrtv1IuU0/Z9YNgd+vQaQs8VuUJ5GFZB1w4PUGTqTp8ixFupddvnFeVxfp1o6ValJqgJKKOuXqTQ1xcpcrp/ECr7BNExsBsqUKFqNVByaQbqMy2v8ApnDxI7dOe7y1lVUqRcGkYYAS8S+7fN10OMl7HLfpFD+/NQilvoXFWH0Do6WKSWaTMzp9yYrb9r53PJmAxprcQon4VeNvlZs4Lij0WOK3GGe/gLUQjiRIX/vpS1csn33XeDEBjaWIDQSc8Nk1DQ2RWQ8op+GUoLAtKBaDWFiMtyYwQjhEJLXvpS/qvmOvu8cjV0BjCXUCwJbE1t+40Wkf9/NbLPFb1IAJXCIhCoGXPWvl8lmPjTU6NKooUGsrZFcX6S2JzT8IiX+rPxbiJ3BVXxZTA0RCGPYNGFGhYr8+4/L3j+jqIh1GIGukAUoct/SKzVeqSPOt2u8LAKjKOc+AyECzgoEEV6nTkYghEUCQhmEBHr/Ir8UE5gqUapBG51bn8zjt8f/X1DPwsCuEqtTp7eokvfSqzfNJRH5sgqwBWFbCRwIGDELWNCBgB3HRj7jsh0R1yj4CdpA2zcjrGKIii6jIFRnBRmfrOVeg/XTgRFrmR3jbLSC6sL2dZRe44pJqqszu7xIb57eTfHfr48ptODHw+yoqbZDQyHECDGBh7HEsTt6Nw6PPY5Z6D1GRGXdzhUHImQas9+fihewSrOj/FNZ6RyAh+iChYaw2qHddEKhIi/Jzm25Ycfvs74zGKaZKTZ9lV2+53nGnfccvbA2A8sOdAhr9pgWHRZ/DNTP+FicmHoIQxWYKrl5vF5X+Q0Bf0IhfbrsW/771GwjYRYRyMLClSfXsFoOUESQNc3DKI7c0P9fefqfs6rpYjy8DdLBAJ3jZVRsOIoq/CHCcOSi7WSUk/mk4u3E5rp99LeIyA98QDAsQVd9RZQgwA47QEAL4feZUfOuD5dgc7I0oZSwT1HlkSDlJEfi5F92G5hNPnAa/kgrSsmyA9tUggBis/rd0EknDPpdL/LIo+c9uXI6/3ecqREUGBa1AYEjSoTNc5SiQgIYkDc2EfKCwMPEEvrvveWiRG+FxFARjKamOI0PazwROtPkYL73lhs5OMqUQ/bhogJLpc+ZVvSdCyKe09pioZFSM7PDmTQIHR1/GT/ZvQ0TkoJkgJpjgNBQiIsCz6VZcv/6/ocgHga1jXNemkGSCKLDPCx+9o3FNRweonBLqETll/vzQPtHs/42QEULY30nl9kozgD+d8ZeIyywClhNO/KFWClDQCscnU2hv+RHSphkC2tJRHesB5oClE48Z6f0jQLx6dXk0SiNOcOi6WLde3XOcQ3IVax+g8tSLgEbWNGJRvBs/3P9saKbRmxojNY+xHlWESBChN2jB5999Bj16JhT5VgvUN7SQEaFRaF1x87TflZMlHoGY20OJyXytVHHBZLiSBJTPDk5P/gaCGGbUyToCCnrXL0+PqtWAwAgMYZqzBW0Nv0SWkxBktUCdF81BCIfgmxtD6+VGHoMG6BBAp1n82Y17O656TZBsZA64EmozLPHD/c/Agviz8Iys3MwgAnyGOPoS0IIrABXZfsrMQJCFeeFn4D/cB7gC4Mo0jIGEIwxWpZfh+vX3IkYZmxuYAk0EQkYpMIW2lbdMG7FWSO263udGkUp1GjeiLlJuU2OQ7y27zJnA0FCIy37MVOsRTrQylZs9ngbNXQJxwS92bc8fcg707aeC3326YiYgGBAz9nffQIPYhjzHIaGtGVTfM7pYiIgQQeE6AI+VfNiKTaBwEjMAbdrZBMXi58qqpSUCREVmdFF+EkAA0AGt4WUF+dDWH/wK8uFIvkPOAgKMakwoA0iIXjjkgdlK/ykw718Efj9DiI8tu3zjvM5OMrsrlhO7THyBuPWynrkQ8kQdZIkwOuoYc5KrFHQSMiTwwS8hx2U+qK0YnVoRIcBo5TZGSDiXA0B3d3dlDNDaHb4vlV6m3EaX2ejJ29RuzRWLnWSmMEEeTKb97K++EUml2vSuCGVYBkjNQnGWIy0LA4Z2KYVFPekAEibIsVCRw4L0jOMB4vb24S0YMexsny7SZ3/1jQizOc7oAqpuHJMEhAMIVfw56N9UxleT2MXxqrzjLaaiM6CFjIOBjwNAacvQiAzQ0RF+MJeZfiiR3N/oAld1EDkV4/xpH8gEQMYvvnLhe1565L/hpYvH5wYdH4Qvz9iRRHuoGcTGA4OXArQ9qIMRwqClFLICH6acpPL9Pl29OZ5hnJ8OXQKa0zrUoS2FQQ9p2y7lh5P8AOiQcyDOjQOuHJoVZga/8zB47VOAW5xab7GnuMJkdB4AzV9y9ZYDVt5C75ammOyWAQZUBdMCkKie/S8EkDegYy6BvPAXoyuHKL5HB7SBDmgb/rjT/ga663zwaw/szCAWU5oFjAmMchsS2u9dAODd9tWgrhF9gLaSJyAOIqqi1GQCGBALPx/+f5AHTFB8+dt/lpPYYjP0mNLfCfKAUBDH/xlsxfMeWSptiBRg1KJd+QE7aYBUZ9FWMmZfNgGYqmhBE0JHFQzIMey7I7ELE4mKfztqo6V78O4mEnQYAMz6Chip3TIAh40v6BBEmM6si1HQeo7lE6z4n5h0VKnl1ZjqtbyOQP7EHICNmQMAXRfvTAjDxghbr7jRBdDMrGsgONkmy6YYBAGeD2zrZfSmGYYnKBDHIDYaEDSjtYNVKNyHzt8ZtrjNl685ysyOcXG3WZVvV5WZwEZ+ai35cwXg4P0EFh/norff4OEnfeQ9hqNqG4gjgMAGDDS5byEC7Dx7Z1gGaCzMJM9hh8IyzurSZhiqArQPCB70i6L9TnLkZBabYnSHBh2L0BFW0fCn5YOaSP68xzhqnsJ3v9GAZDx8DktPCvAX/9yPoNYFNVRcrguOSN4iyy6FCBKCarKBXQDm2R9tJ9RS9nbMmeDi3ynupzW/v7k4GsVyQbUJzg+AT38simSc4PlAEACLjlA485QIMjmGFJiAAmlSIU1jjJPhxvW8NOAS+LUHoO9YDDroo0PFw6BEGB3QFn5+R54svsfvdoPf6h42zs/vpYq/o9Abs6i6FmhuDMfQKBmaPMzAXjMI2kw+d0xNdL4argCvfRr85tM766Y0IM7NFhnADMMA4Xv81v0w930XSO4Q8OHiFUZsFriWkZ/imviBW05UfBQSkHLXpFB67TkMUCJiVwARMTRiI1Tos7jJkf+GmwSSDpBQoTk12I8Y8A8sqgUpAMOA5zH6Mww9zO3OFxibe0LqDvTOWkMKwHEIEbcYOuU9hQEGnNhhzJOKM8HFYyxqZu4YBvoyDNchzNlH4uSFErNniO15yCJOWODg+qsJschQKc8cRo3e36ixZq3Gex9oSAlEI1QTi9UutLAYfSlXgSEF4ZzTI/h4m4v5hzihBB9kEpWY4JjDHRxzuLPbv5nJMZ76vY/ld+fx5nsBkvHqM4Gqp5S2xeQxedI5xgH7SHz9yjiOPdIZNAmkSPg7TQgJYxC0q0ZeAhIxwhknuzjpGAff/mkav3veR6LKTCBqkIwbn/ia0Ts3xRs9NO4/oee450j+TI4x/2CFm77ZgGOPdGDM9nIHQcM/DUGhEzzwSwodYilDhio5zVoDyTjhxmuTmHeQRC7PqOaiXVHFYlT47CJjGkdHXqwBBfBbD4Y2voru3BSvomFL+7upUJexGVWRRN4kEECNZsHIHhfl8TxgrxkCf39dEtObBbQOmUKI8sSQFNuJfri/L2XoJEcjhC+2x8Fc3dCpqpbUVwjQb1rwR28e9nHXgVmAKhmMVYwO8btPQ995HsSxXwJUfJBnxUBQAL90G/jtlcWGF13x2HSQxsZgP2R1AyTZmUAjCYtAM667MoGZ00Lil7J8I9YY4IHHCnj1zQBHHqrwscWRYRlHyvDzxx3p4MB9Jf74oYbrUFVCpKqaGsAzETyT+ShOSj46Ok5mU0yW3Q/9h/t3/blRdnuV9pK9lj8OWW5Es9gEzTYusCvJ3Z9lLD7WxamLXBhTPvEbDk2gH/97FrffnUc0AvzXAwW89Z7G1y6PD/x+MKMxA64DHLyfxFvvaURdQHMdmUCGJeKUxsr+i7DVnwElRjl+nDnM8EZ28xqlkyzIwDDhsfQFcOBVbVEfpkaPLQQBFyyLjOq4TVsNHvhdAdOaCE1JwrQmwgOPFbBpm4EYRn6VHN9kgqqaExDVdH5dyuOD4ED8Ytv/giQDw3L0ZRO7e2F0OwIcYbAqcwZezC1GTPTbTTG7m1vgM+bsLbHoCLXLFu3xrEgvWboFr7oFdFWNAhlIJEUv7tz2NTybbkVEBtCTIPJqIKBII6sT+Nmmvy9ukrHYXcKr4AHz56owQVVBkTAVk2UzWwQ+tjiCrcUega29jHNOj2Bmixi2X0CIUK9/sMmENUX1mAcIm8lCXfbtD2/H9/c7B4fEViMfKEjSEzKSULOCIwIQAf+04Sd4o7AIjXIbNFvpPxIOP0gNuGaVKEtRrAW69rI45h4g8cqaAEcdqnD24siAiTScz7Bhs8E76zRcl6pWI6SqnwcQcCmPbXoWvrH+XnTs/TksTDwBYwDfyGLSxFQ9F8FMEGQQkQEyOonvbPgXPNR3GRrEVkv8ZTixEYcw70C5U4lDJRaQFMC5rRGc2xopaxzsqpd8bOszaEoWK0nrNRNsIBGlDLYGs/H1dffismnfw6dafoxG1VejNamhzjYGeKL/bPzb5m/h9cJH0Ci2Qlu7f0QTJgiAlibCnH3EqBlgQAOb7blLKXatMQDg8Re8AVMI9V4KYSARoTw0JP5189/hwb5LsaThV/hIfCX2ddYgLvqrsig7bxLYGMzBH/LH43fp8/Fi7jQQGI1yqw15lpv8Chj776XQlBQDpc4YQzh1JOlPBHy42eDVNRrRKpo/Na8FMhAQMGiSW/GBfyBu2fLX+I+tX0dS9ECRX7WNkBndgCw3wIGHmEiDir7AaIiBdpCAjImpY69l8ktr4NADQ3PVVHnSpGFAFs2frb3VNX8mpBiOQdAs4VIBUZGFYYkcJ8GGqrU/EJI0msVmMAsYiIr1jChKrSAA/IAR6O2EIATgKIKrwn+bKcYMXGT4I+eqqpcllu6bMcB93QU4iqp+L9XE3VgakMISQVXrPQZ/V6XhPwaQyYajPaY1CczbS2L2dIFYNJRMPX0G6zYYfLDJIJ9lxCIE18G4Sa1SSfEQqVtksmo3jZSkf1OScPjBaoh9Pt6EX7oeJYH/vC+PV9YEYRLM7AHl0JMxCi8lkM2F3trxRzs469QIPjJfYdY0sZMJkPcYa9ZqPPach0ee8vDBJoNknAYaRsbSZVXwGEEQMlQp/i4FoBTgugRVRa0TFr8xDt5PYe8ZlTvA5ZiGgxlcALh7RQH/+l9ZxGK2IQYTWfLb28+Yf4jCFy6K4ZRFzk5peh6kJaIuYcE8hQXzFD59ThT/eX8edz1YADMQcSvrxRci/HxfmuG6hDl7Sxyyv8Q+s0Kt4/lhWcE76zTeWa/R08+IRQmRcdQ6Q5Z0BsDhB8uB8xKicu01EtJZxhtrA/zmkQJWrPIQcWnY8gjLADWIeABAf4Zx0VlRXHtpDNEIDahnQYNG/g3X0A1gerPAtZfGcdLRDv7h3zLYsNkgESvPkZMiJIZYlHDe0gg+ttjF/LkKEWd4KnpnncbKVR7uf8zDug0aDQkaYkuPl/2/8AinIvu/xCh3PVTAyqc9JOLDCwEG4PvApm0G72/Q8AMgER/fa7AMUCEyOcaXPxPH5edHB+LWUoSRiXIkHRc7n447ysFN32zAn38vjbXrNeIjqHRBQG+acdIxDr78mRjmHaiGMJjh7fFzKmqKg/aTOGi/GD6xLIrld+fwq4fzcBRBqbFPgCEK6/KnNQkcdWhl9n+p/OG+7gJefM3f7bUTAUoRXJcQidR+co2wJD+o3DfD+OJFMVx+fhRah4RX6SCnUlOHNsA+syS+9+cN2GumRMHbdWcTUSj5r7ggih/8ZQPmHaiGdFkRDW0kKWkgU+ygmt5MuO6KOL711SRcN6zbEWIcCuA8xtw5odNfbvyfi9GxdR9qvL9RY0aLQCJGSCaGfyXiYdCgJDhqbu5a0g+Jqi/DOPs0F1d9MgZdVOFjTfhoHXZPdV6bgJLDF5EJCqNMX740ji99Oj4wTbmcLitRZLZSK+GSE1187/qG4lS2sbUSErZPdSsxW3m5nhAvvR6gN80gKjrwu3lNZNhYWLsfyHvAfrMlrrsiPiDpxiPZI2VImEfOVfj8p2JIZ3mIZC4x3qXnRXHZedEBP0GMUusEGjjqUIVv/1kSQoR+B40hIRWNED5SbHinCv2o518N6qLC1jIAAb7PuOaSGJoaxE7dSeMRUTIGaD87igXzFLJ5HpDu6Rzj+KMcfOmSeCj1x8h4qsgEi+YrXHtpDNk8j2pJZqn3d87eAocVfZFymLJU2ZnJMV5eEyASoZoNuLIMMMo692yOsWi+g2UnuWEaXow/gzEARwFXXBAbsHO1AWKR0HYvtRaOh9ZRRf/jk2dGsfhYF+ls5QNpRdH+P/ZIp6IwbsmUeWVNgA836ZqPQ7cMMJppKwxcfFYE1VyHJovzMk9e6GDBPAcFj5HNMT6xNIKD95cDPsd4rwP50qdjSMQIgak8M6sUcMpCZ1Tfv+olH36Aqo4zsQwwHm1+HnDIHImTFjrhTBtR5SIvAZzT6iJfCPMF7WdHh20IGS+z66D9JM461UWmAi0Qtj8C+8yWOGpeZe2PQoSJs//5Q4CIS3WxmErs0cscCozFH3HDh2WqO7m7ROSnH+sgESOceLSDvWaIgTAnqlRc9skzo2Un4gabPycsUIhHy3ekS2bSm+9qrF2nEXFGNabJMkBVF1KKoXH0WJQGyhyoBhrHcDg7f+HhDk5d5FS1jLp0jQfvL/GRI50B57scpnEUsOQEt6L7UrqMJ/7HK/u7LAPUyNQpFZZlcoyefkY6GzZlT28mHLL/6Nv8Rovzl7k46lAVllVUs7a+KIFbj3PCbVNUXkj44P0lFsxzKgrJimLe4+mXfLhO/ezlVFN6WUNxYZvnM1qaCEce6uDwgyQO2EeiuUFgVrGsuVYMUCL21uPcneLm1dQCxx7pIF4spHOdXSefSubPaYvcgZLucnyHUuJuzbsab72nEXGpLsyfKcsAQoRZzP4849ADJM5pjeD0Yx3sO1tOqqK7WnwPMzB7hkDbCS4efdoLq0wdQtTduYxam3AwbduJbkXnOcT8yTGaG6rbxWUZALvPvqazjJZGgWsuieETSyOIRmhoU/Yg21aIqW8CEoC//lICl50fRfczHh58wsM76zTi0e2Fc6Wpz8cf5WDuAbKi6JQUYQLuiRf8qs3wtAxQ5oPo7Q8TODd8IY45e8sBoi9lWeUenPk4cF+JKy+M4aKzorhnRQH/fm8OvWlGMhZSutbAWae5xZ7p3VfA7mj+vLImwJvvBQODs+rGWphSxJ9mfGyxi+/fkMScvWVY0Ynt8+dh53sOmDmXfjyKn93YiEVHKPRlwj7nOXtLLD7WHVXr44qnPXhefSS/phwDlIj/3FYXHV9JDsT1pYQdeThMRKxUPTpnb4nv39CA85ZE8MEmgzNPcQfWEpVV+szFmqYs4+kXPUSj9SX9p4QJVOqiOvFoB3/5xeRAZ5awhd4jVo8aA7gO4a/+JIGIQ1h6klvRINtS5eyzL/tY92HYB20ZoNZDm3xg5jSBb16TGOLQWZQXLSsR8deviu8Uri03mvXbx71Bg/2tCVTzsd1/dnkcs6aLcS8q25P6oCuN3JQmOq9dr/HCq/6ILZ+WAaogvdJZxunHuVh6olt20sZifHITJYZ56AkPfRmu23tftyRjTDiO5OpPxmpSy2MxlPilAHIFxopVXt2FPuueAUpJm9OPczHvQBl2cVnpX9Nx6QDw+PM+3ntfI+LW7zhIUa8SSEng/KWR0OdiS5S1LiU3JpziVu+CR9RjqYPnh9tKjj5M7RHlDJPN9CQCXnzNx4uv+YhF69P5rUsGkCKsVtzaa9B2ogslUdc3v57xq0cKCHT9ZX5Rj3mAUlVjTz9j0REKRx/u4IQFTs3r+K3tH7ZHvrNO46nf+xV1mlkGGIPD6wchA1xzcQyXnR+D64T9vNUa122x67pnIuDXjxSQznLVl1fs8QwgipneaATo+HICJy90ty9tcy091lr6CxGuLX34yQISsfoNfdaFD1AaqedI4B+uS+LkhS4CjapMUbAoP/F114N5bOvlcHevZYDqMkCuwLjuyjgWHeEg0GHo02JiiF8Q8P4mjfsfK0wJ239SM4AUQDrDaDvBxTmnR6ANBiSOdXonhgGIgDsfKEp/Z+pc26RkAG3CwaxXXhAdUuZABKzfYOAHlihrSvwCePd9g/sf85BITB3pPykZQAggmw/bGucdqIbYmc++7OPWX+ds/L/WDABg+d059KUZSkytzLuYlHtpDbD4WGdI5tHzge/8PINoBFWd42mBnSI/r7wZ4NGnCmiYYtJ/UjKANkBDnDC/tJe2aH8+9pyHP7ytsV9ptIn1BWoijIwBbu7KwQ+mpv8lJt2s/iDcS7VXcS1nqc5n5SoPUoSjBS1qI4iIgNSzHla95CMRpylpdorJV2zFSMYJyeK2QFGsO3/rj+HEsXjUKoCarYgH8M56jUBP3eibmGwqlznM/A6ebbllm0FfmiEloKQl/VrCmeJ7RMWkXFphhhJ5Ng8EOly45jqWKCciAzxVoSab1iUCsnmDICh5YWESrKSClbIawGIKawAlCP0ZhueH9SZCAIkYwVXhxGFL/hZTVwNw2PHVl2b8d6oAzwdefyfAu+9rFPxw6YIN/1tM+XJoIuBHd2TD6AMAx6EBx9jCYo/oB4jHaMDcMVbsW+xpDLBj0qXkBGttuaGW0Hpq+12i3mpTNvfwwABci+pPitvSU1x4x5YBJkWSbPVbge0JqBEDGAO8vjaoi43vU54BDIc9Ak+84CGTZQhbEVr1OqBX1gR44x1d16MPpwwDMIdZ4PUfGiy/JzfQM2z7AqrT/sgM3HxXDtrwlNa4qt6mkiXjhP+8L4+9ZkhceEZk4KEZ3m6ncnGixEgT45h3ZqCxHFurbLkQIw8GMMXzowquq1R6bgzw3VsyeO5VHw3xqdcDUN8LMijcavL92zJ4/Z0Anzk3igP2kRhNjVxpU8pYtqxM5pEyQlZe87Npq8G3fprB86/4SCamNvHXJQOUWvSiEcLdKwpYucrD4QcrzJ0j0ZgkCAF4HrD/3gIfPTUybCN96b0PNxvclyrAdba/N9pjazcpAzhxgcIxhzvDbsMpvffiaz5WvRwgVkwglnNdQgDvfWjw5AseZk4XYT0WLANMzlJ1BhoThEADz73q4+kX/YGH2J9mnH68MyIRr9tg8IPbsgOSTo7h2Jo8LBmGgf/86hiOOdwZlvFK7z3zso/v3pLDjOZwb+9I1zX4O+p128setyOstP83UcoaF21cVwENCSqr1n1aMw10O43lWNRoMjYAxCIjn18sQpjRTGhpChmg3OuaKN/GMsAYtAGboQ8w0OU9xNK6UF38/FiOrRUCXV5piClei9aVXRdsObSFhWUACwvLABYWlgEsLCwDWFhYBrCwsAxgYWEZwMLCMoCFhWUACwvLABYWlgEsLCwDWFhYBrCwsAxgYWEZwMKiHhlAZQwDrO3tsZgaYB3SdJkMoGm6BqEA2HnkFvXdLkggEJGXa5puymYA7xAUCNRLJGDHcFrUNQuQADPnkFkblMEAxABTqpMCgDeRkABZBrCo335xIgkAPanbDyyUpQHa7wzfI9AfiRSoTjUAD56qW+ECuLEcW6vZSLv7/tLvqc6uC+M/RI2JBADaUhLu4c/dTIXY+C/h7TEwr8tx3MgryIBQ/SVfgoCoy9iyjWG0DyElGGLI14Z3QGPLtgIIAZQg6DEeWwtIAiKK8cGGAoiconSjHYZnMYg0tmzz4KoAkkIVPpmva0cuNRBgFuMxRJBJKIB4PQC0tkKmUgh2ywCzZoX3giBeYNZgNiLkorERfy6Iw9OxmkwZFgJ4bg3w698Bn2oDWGuQpOItMSAiFIzEnSsT6CkkEEgMDLcay7E1GVkO4J4ngU+cAxyxP2CMhiiOh2NjIITE+9sU7l/VhKwBvOz2qW+T9bqG0gojqrKIyBwMy7GrAGYA9DbKnQvUNT9kAEN4mf1MRgiVYNY8ll3hGb8RR05/BgtnP4ak01ea9l9VQvEDgnqNYRZ+GqL5mO0ChiQEgL4//AInq9/jtFPlkMFCYzm2NgRCyOUNtq1KAHt9BeRMG/TL8Hy2Pv9DXDJnA2KHCZiixJns11WiiV5vGp55/0y81XMUEk4veAypKgYT2ECweWWwcN/xW3elPbD0yq3PKCdxXOBnDI1CDRAYBR3Fnxzdic8c9QNIx6/dvh0C4ANAEzD3m8DsCwHVDGReB/54M7D+NiBahWNrMh4aQAFA/EjgkG8C09vCk+57Dnj7n4Ft3eH5cR1d16Dry+Yb8NPn/x6/XPMnSDr9MKMyh0peEAVGm0Url09/taODRWcnmREZoLWVVSpFwbKrtv6jijTfEBS2BQCpyuxVjT6vBZ+a9zN847RrwQUJY1S1hf9gYQIQQSIPaABuHBARwN8GaICVE95YHsdja8TYJZNGmEJ4Dm5j+AuvN3z0MrLzFLjJfl2DzlFKD5CMG1b8Er9bdx6STm/F5hAzG6miwuj8Wx+kp81f3UXecKbHsES93Q/Af5sgdwMYslLJrVkirtK4YO7NMIEAWEKKAOPoV498M0uX6AhA5wCdBUgCjgSxhqRdOOVjORY1vDbphD+DvuLpOmH8jgNIUYfXVTxHrV1IWcBl87+PVe9/dFQOMREZISNC68Jzq7vIQztLdJEuKxHW1UUGYFLJlmdNkH9dqBgxl28UEhiaJZJuD2Yl1kMYAyIzcTqVdfiQS0qs7CqPsRxbi0sz4YtU+GJT5vlN7usSQgOacEDDG2iKbEXAquJ0FIMJAIThRwGgdePwbL0r1uLW1m7525uoQCS6hIqCCKYSM1WSRtZvwLbcTLAQYKbJMEZ3Ao6dzNc2Oa+LmWCI0O83Ix/EICoWnsxEQvpeX0FzsAIAUm3D0+8u7fq2tjaTSgEc+HcE1Hc9INximqQMSiZI0uj1puGet67GV2d9AzpwwEywCx4tMOJkawHl+uj+4wXo9aahyd0GXYEPwIBRKiG01//0iuWz3wJYoJMqY4DOTjJFr/mNZVdueUC5TRf4fq8mkCzXB0g6vbjrjWtwcPMrOPfw22xVkUXZeZxn156J5a9+AwmVrjwKxACRJCbqKibARCpVoQYAgNWrQ4EtBP3AmMIFVKF7RGAoCvBPq/4Fz3+4BKfPuRvN7mbA6gGLXVBuv9+MZz44E/e//VkYVlDkgyuiF2YhldReX682/i8BIJXadVJ7xL/c0dEhOjs7zdKrtjzqOA1Lfb+/bC1QYgIgTIaF3rmxDGCxa9eVBRiEhNMPgqmQ+AGG0Y7bIgOv57ZHb51+VXs7y65hoj9lb4hZvfpGAjrBRJ3GBEup4hMKP590e3YMSNvnbbFj7eaAU15iBFQcRZWkg6xmFjeF73SVFy3fHUpctOSKTb9yoy0X+l6PpoqWcFpY1ER/aMdtkp7Xc+/KW2ecP1zmd1Q9wfPngwEmYdy/0H42R6RoihXOWkwB+icQ6SBnBKu/G+zDjpkBOjvJtLdDPHpH0xtG5//RcZsEGLZn2GISSX9jVKRJmKDwi0dva352JNu/4qkQXV0wHR0s3MaZ/+Tne16UTkIx272DFpMjdSbIIe1n+h3IbwJMparmcRyLQrx6dRf99iYqkKAvMAceCYetKWQxCaCl2yi0Lnzrwdtb1ra3Y5eJr1E5wRhSKbpSpVJLgmVXbLpexWZ8JyhsrbhS1MJiHE0f7TiN0vf6npqemb54/nxwZyd4x9bHcRuMlUq16fZ2lo/ePvO7XmHrb5xIiwKbwD4Ki4moBhTkkg4KacV8dVcX6c6B4Q6o1mQ44q47YcBMflReHXj9r0qnQTGMdYotagwyUsUEm8K1D90+87X2dpblmj5jG41IxB03gh7/afM2odMXGeNtkSIq2U6Ts6id7eM7kRYV+D0/fPS2Gbe3trIqJ+ozZh8AwyTIll65cbFU8YfYmIgxHhMJO3PUopqWT6Ci05Vf6Ll7xZzmT7avBnV1wVRi+owLAwx2ipd87sPzlZO8i9k4xnjGMoFF1Yg/0qICr/+JIFY4O/WTWZliqydPyHToVGpJ0NrKauXyve7xg8xnSEhPSFdYc8iiWsSv/cyzCNKfSP1kdhodoNES/7iNR0+lKGhtZdV9++xfBkHmQkBkpYxJZusYW4yjzR+dpgI//USaes5+9I79tnR0sKjU6R13E2i4aRJLrtxwipKJO0lG9tVebwASNk9gMVqpz0zCuJEWGXj992ZR+OyTt8zsxzgQ/7gvyEilKGjtWKlW3jb7yYLOLjFB/lkVna4YrIsjuiwsKqruJOGQchqkX+j54SP7N1zw5C0z+zvGifirNqCkFB1qbX8lKRv2+7HjJK7QQRbG+LaM2qK8oVYMLd0GZXShX5vC11beOuNWgGksDm/NViR1dZHu6GCR6joqveKW5iv9QvqLYNHruM2SwbqSESsWexrpG02kSEValNG5x6H9U1feOuPW9vZiV/w4En9Vd4SFjQhMHR0sVtzWcjP7uRO0zt/ruI1SqqhgNtYsshgs8jXA7ERaJAnZ43u9N7T0Pdj2yG3TXm5tXVlMchFXbX5aNTG4NvvMq3ovM0QdjpOcGwRpsPYDBgSNdQS1RV3SPYMNQUjlNkIHWYbh//AF35j6efObAFBOV9ekZ4CBCwGATjKnXL2pIUGRa5n5a8ptmK2DHHSQMyBiAsRYJlFb1APRwxDAREpJJwntpw0I98Dof37k1mmPDxKaptqTu2pOaIO1QesVG/ZyVexzAH2BZORQAkEHGRjWOiy7IwLZVa5TwKHlovsKIiGlSkCQhO/39wDi15LMzx76efMzA/QxH4zO2szSpIlq32xvhygxwrEfXx+fNrvxXGb+HLNpU25DEmCYIA9jvDAcNjDvmkDhnEU7Zm5y7aNiLq0lKu5nZDARhBTShZARAEDg9RcY/BSR+BX55u5H7pj2XslCWL26i7q6LtYTMWd4woZAtrZBplI00E+w5OqtBwgWZ0HIM6D9k0mI/aSTLPrrBmwCcOgvgWGDSZgky7iIBIgEQBJCqNDQYQPf79cAryVyniHolT7RypJ9X5L4YRPLxExPpsnS0N/eDrHjjWj98oakkxeHa1YLiHkBEQ5i8F4ATQdzEkAEFQzpsqjOEmoCfCZkAeoBYwuI1gP8tgS9DFJr1ve/+8bqrqO8wc+7tbVbptq6DTo7zcSy7mRDB4vWboi2NphdSYX2dnZ7Ih86kh0ZJIQ1hCYQKmM416QNMtkgdduBhV3F6Ts6WHR3d4tUW5tBJ5nJo7sm+aiX9vYuAbRj43zQrNVdXGsb0WJ0Zi0QLlqptEfXMkB5S4IsoU3ex2MfjoWFhYWFhYXF5Mb/B3lZarYHC4aTAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<meta name="theme-color" content="#4361EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap">
+<style>
+/* Pantalla de projector: barra de control a dalt, escenari de la ronda al centre, fila de pissarres tàctils a baix. */
+:root{
+  --bg:#F5F7FC; --surface:#FFFFFF; --ink:#0E2841; --muted:#55657E; --line:#DFE5EE; --fog:#EBEFF6;
+  --accent:#4361EE; --on-accent:#FFFFFF; --accent-soft:#E1E6FD;
+  --bad:#E63946; --bad-soft:#FFE3E5; --focus:#4361EE;
+  --verd:#06D6A0; --taronja:#FB8500; --lila:#9B5DE5; --on-vivid:#0E2841;
+  --verd-soft:color-mix(in srgb, var(--verd) 22%, var(--surface));
+  --taronja-soft:color-mix(in srgb, var(--taronja) 20%, var(--surface));
+  --lila-soft:color-mix(in srgb, var(--lila) 18%, var(--surface));
+  --f-display:'Quicksand', 'Nunito', 'Segoe UI', system-ui, sans-serif;
+  --f-body:'Quicksand', 'Nunito', 'Segoe UI', system-ui, sans-serif;
+  --r:16px;
+  /* Colors del que va directament sobre el fons (títol, etiquetes, rellotge) */
+  --on-bg:var(--ink); --on-bg-muted:var(--muted); --ring-track:var(--fog); --ring-prog:var(--accent);
+  --primary:var(--accent); --on-primary:var(--on-accent); --warn-on-bg:var(--bad);
+}
+/* Mode de pantalla: clar, fosc, blau intens o automàtic (el de l'ordinador). Paleta del gestor de sessió.
+   Es tria amb data-modo, un atribut propi d'aquest programa, perquè cap pàgina que l'allotgi el pugui canviar sense voler. */
+:root[data-modo="fosc"]{
+  --bg:#0B1424; --surface:#111D31; --ink:#E6EDF7; --muted:#A3B2C7; --line:#24344C; --fog:#1A2840;
+  --accent:#7B93FF; --on-accent:#0B1424; --accent-soft:#1F2C55; --bad:#FF6B76; --bad-soft:#3A1B22; --focus:#7B93FF;
+  --verd-soft:color-mix(in srgb, var(--verd) 28%, var(--surface)); --taronja-soft:color-mix(in srgb, var(--taronja) 28%, var(--surface)); --lila-soft:color-mix(in srgb, var(--lila) 28%, var(--surface));
+  color-scheme:dark }
+@media (prefers-color-scheme: dark){ :root[data-modo="auto"]{
+  --bg:#0B1424; --surface:#111D31; --ink:#E6EDF7; --muted:#A3B2C7; --line:#24344C; --fog:#1A2840;
+  --accent:#7B93FF; --on-accent:#0B1424; --accent-soft:#1F2C55; --bad:#FF6B76; --bad-soft:#3A1B22; --focus:#7B93FF;
+  --verd-soft:color-mix(in srgb, var(--verd) 28%, var(--surface)); --taronja-soft:color-mix(in srgb, var(--taronja) 28%, var(--surface)); --lila-soft:color-mix(in srgb, var(--lila) 28%, var(--surface));
+  color-scheme:dark } }
+:root[data-modo="blau"]{
+  --bg:#4361EE; --surface:#FFFFFF; --ink:#0E2841; --muted:#55657E; --line:#DFE5EE; --fog:#EBEFF6;
+  --accent:#4361EE; --on-accent:#FFFFFF; --accent-soft:#E1E6FD; --bad:#E63946; --bad-soft:#FFE3E5; --focus:#FFB703;
+  --on-bg:#FFFFFF; --on-bg-muted:#E1E6FD; --ring-track:rgba(255,255,255,.28); --ring-prog:#FFB703;
+  --primary:#FFB703; --on-primary:#0E2841; --warn-on-bg:#FFD166; color-scheme:light }
+:root[data-modo="blau"] .franja{opacity:.9}
+
+[hidden]{display:none!important}
+html,body{height:100%}
+body{background:var(--bg); color:var(--ink); font-family:var(--f-body); font-weight:600; font-size:16px; margin:0}
+*{box-sizing:border-box}
+button{font:inherit; color:inherit; cursor:pointer; touch-action:manipulation}
+button:focus-visible, input:focus-visible, select:focus-visible{outline:3px solid var(--focus); outline-offset:2px}
+.app{height:100%; display:flex; flex-direction:column; padding-inline:16px; padding-block:0 10px; gap:10px; max-width:1600px; margin:0 auto}
+/* Franja de colors, com la del gestor de sessió */
+.franja{height:8px; border-radius:0 0 8px 8px; background:linear-gradient(90deg,#FFB703 0 12.5%,#06D6A0 12.5% 25%,#4CC9F0 25% 37.5%,#4361EE 37.5% 50%,#9B5DE5 50% 62.5%,#F15BB5 62.5% 75%,#FF6B6B 75% 87.5%,#FB8500 87.5%)}
+
+/* Barra superior */
+.bar{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.brand{color:var(--on-bg); font-family:var(--f-display); font-weight:700; font-size:1.35rem; letter-spacing:.01em; margin-right:auto; display:flex; align-items:baseline; gap:10px}
+.brand small{font-size:.9rem; color:var(--on-bg-muted); font-weight:600}
+.tabs{display:flex; flex-wrap:wrap; gap:4px; max-width:100%; background:var(--surface); border:1.5px solid var(--line); border-radius:22px; padding:4px}
+.tab{border:0; background:transparent; padding:8px 14px; border-radius:999px; font-weight:700; color:var(--muted)}
+.tab[aria-pressed="true"]{background:var(--accent); color:var(--on-accent)}
+:root[data-modo="blau"] .tab[aria-pressed="true"]{background:var(--ink); color:#FFFFFF}
+.iconbtn{border:1.5px solid var(--line); background:var(--surface); border-radius:999px; padding:8px 14px; font-weight:700}
+
+/* Escenari */
+.view{flex:1; min-height:0; display:flex; flex-direction:column; gap:12px}
+.stage{flex:1; min-height:0; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:16px; align-items:center}
+.left{display:flex; flex-direction:column; gap:18px; min-width:0}
+.label{font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; color:var(--on-bg-muted); font-weight:700}
+.sol .label, .panel .label{color:var(--muted)}
+.tiles{display:flex; gap:clamp(8px,1.2vw,16px); flex-wrap:wrap}
+.tilecard{flex:none; width:clamp(64px,8.5vw,128px); aspect-ratio:1/1.1; max-width:100%; border-radius:var(--r); background:var(--surface); border:3px solid var(--ink);
+  display:grid; place-items:center; font-family:var(--f-display); font-weight:700; font-size:clamp(1.8rem,4.2vw,3.6rem); font-variant-numeric:tabular-nums; box-shadow:0 5px 0 var(--fog)}
+.tilecard.empty{border-style:dashed; border-color:var(--line); color:var(--muted); box-shadow:none; font-size:clamp(1.2rem,2.2vw,1.8rem)}
+.tilecard.big{background:var(--lila-soft); border-color:var(--lila)}
+.tilecard.flip{animation:flip .45s ease-out both}
+@keyframes flip{from{transform:rotateY(90deg)} to{transform:rotateY(0)}}
+.targets{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+.targets.one{grid-template-columns:minmax(0,1fr)}
+.target{border-radius:22px; padding:14px 20px 12px; display:flex; flex-direction:column; gap:2px; color:var(--on-vivid); position:relative; overflow:hidden}
+.target.v{background:var(--verd)}
+.target.t{background:var(--taronja)}
+.target .num{font-family:var(--f-display); font-weight:700; font-size:clamp(3rem,8vw,7rem); line-height:1; font-variant-numeric:tabular-nums}
+.target .what{font-weight:700; font-size:1.05rem}
+.picker{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
+.bigbtn{border:0; border-radius:var(--r); padding:16px 26px; font-size:1.25rem; font-weight:700; background:var(--primary); color:var(--on-primary)}
+.bigbtn.alt{background:var(--lila); color:var(--on-vivid)}
+.bigbtn:disabled{opacity:.35; cursor:not-allowed}
+.msg{color:var(--on-bg-muted); font-size:1.05rem}
+.msg.warn{color:var(--warn-on-bg)}
+.rcol .msg{color:var(--muted)}
+
+/* Rellotge */
+.clock{display:flex; flex-direction:column; align-items:center; gap:10px}
+.ring{width:clamp(150px,18vw,260px); aspect-ratio:1; max-width:100%; position:relative}
+.ring svg{width:100%; height:100%; transform:rotate(-90deg)}
+.ring .track{fill:none; stroke:var(--ring-track); stroke-width:12}
+.ring .prog{fill:none; stroke:var(--ring-prog); stroke-width:12; stroke-linecap:round; transition:stroke-dashoffset .95s linear, stroke .3s}
+.ring.low .prog{stroke:var(--bad)}
+.ring .time{position:absolute; inset:0; display:grid; place-items:center; color:var(--on-bg); font-family:var(--f-display); font-weight:700; font-size:clamp(2.4rem,5vw,4.4rem); font-variant-numeric:tabular-nums}
+.ring.low .time{color:var(--warn-on-bg)}
+.ctrls{display:flex; gap:8px; flex-wrap:wrap; justify-content:center}
+.ctrl{border:2px solid var(--line); background:var(--surface); border-radius:999px; padding:10px 18px; font-weight:700}
+.ctrl.primary{background:var(--primary); border-color:var(--primary); color:var(--on-primary)}
+.chips{display:flex; gap:6px; flex-wrap:wrap; justify-content:center; align-items:center}
+.chips .lbl{color:var(--on-bg-muted); font-size:.85rem; font-weight:700; margin-right:2px}
+.chip{border:2px solid var(--line); background:var(--surface); border-radius:999px; padding:5px 11px; font-weight:700; font-size:.95rem; font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:var(--surface)}
+:root[data-modo="blau"] .chip[aria-pressed="true"]{background:var(--primary); border-color:var(--primary); color:var(--on-primary)}
+.ctrl:disabled{opacity:.35; cursor:not-allowed}
+
+/* Pissarres: cada equip té el seu color (el mateix que el seu camell) */
+.teams{display:grid; grid-template-columns:repeat(auto-fit,minmax(86px,1fr)); gap:10px}
+.team{min-height:88px; border-radius:var(--r); border:2px solid var(--line); background:var(--surface); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; position:relative; padding:12px 6px 6px; overflow:hidden}
+.team::before{content:""; position:absolute; left:0; right:0; top:0; height:8px; background:var(--tc)}
+.team .n{font-family:var(--f-display); font-weight:700; font-size:2rem; line-height:1}
+.team .s{font-size:.8rem; color:var(--muted); font-weight:700}
+.team.reg-v{border-color:var(--verd); background:var(--verd-soft)}
+.team.reg-t{border-color:var(--taronja); background:var(--taronja-soft)}
+.team.reg-v .s, .team.reg-t .s{color:var(--ink)}
+.team .ord{position:absolute; top:12px; right:8px; font-size:.85rem; font-weight:700}
+.team:disabled{cursor:default}
+.teams.locked .team:not(.reg-v):not(.reg-t){opacity:.55}
+
+/* Teclat */
+.overlay{position:fixed; inset:0; background:color-mix(in srgb, #0B1424 50%, transparent); display:grid; place-items:center; padding:16px; z-index:20}
+.sheet{background:var(--surface); border-radius:22px; padding:20px; width:min(560px,100%); max-height:100%; overflow:auto; display:flex; flex-direction:column; gap:14px; border-top:10px solid var(--tc, var(--accent))}
+.sheet h2{margin:0; font-family:var(--f-display); font-size:1.8rem}
+.choose{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.choose button{border-radius:var(--r); padding:14px; border:3px solid; font-weight:700; font-size:1.2rem; background:var(--surface)}
+.choose .v{border-color:var(--verd)}
+.choose .t{border-color:var(--taronja)}
+.choose .v[aria-pressed="true"]{background:var(--verd); color:var(--on-vivid)}
+.choose .t[aria-pressed="true"]{background:var(--taronja); color:var(--on-vivid)}
+.display{font-family:var(--f-display); font-weight:700; font-size:3.2rem; text-align:center; border:2px solid var(--line); border-radius:var(--r); padding:6px; min-height:84px; font-variant-numeric:tabular-nums}
+.keys{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+.keys button{border:0; background:var(--fog); border-radius:var(--r); padding:14px 0; font-size:1.8rem; font-weight:700}
+.row{display:flex; gap:10px; flex-wrap:wrap}
+.row > *{flex:1}
+.padhead{display:flex; justify-content:space-between; align-items:baseline; gap:10px}
+.padleft{font-family:var(--f-display); font-weight:700; font-size:1.7rem; font-variant-numeric:tabular-nums; color:var(--muted)}
+.padleft.low{color:var(--bad)}
+.padbar{height:10px; border-radius:999px; background:var(--fog); overflow:hidden; margin-top:-6px}
+.padbar i{display:block; height:100%; width:100%; background:var(--accent); transition:width 1s linear}
+.padbar.low i{background:var(--bad)}
+.oncheck{display:flex; align-items:center; gap:12px; border:3px solid var(--line); border-radius:var(--r); padding:12px 14px; background:var(--surface); font-weight:700; font-size:1.15rem; text-align:left; color:var(--ink)}
+.oncheck .box{flex:none; width:34px; height:34px; border-radius:8px; border:3px solid var(--ink); display:grid; place-items:center; font-size:1.3rem; line-height:1}
+.oncheck[aria-pressed="true"]{border-color:var(--accent); background:var(--accent-soft)}
+.oncheck[aria-pressed="true"] .box{background:var(--accent); border-color:var(--accent); color:var(--on-accent)}
+@media (max-height:820px){ .sheet{gap:10px; padding:16px} .keys button{padding:9px 0; font-size:1.6rem} .display{min-height:60px; font-size:2.5rem; padding:2px} .choose button{padding:10px} }
+
+/* Resultats */
+.results{flex:1; min-height:0; overflow:auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:16px; align-content:start}
+.rcol{background:var(--surface); border-radius:var(--r); border:2px solid var(--line); padding:0 14px 12px; min-width:0; overflow:hidden}
+.rcol h3{margin:0 -14px 8px; padding:10px 14px; font-family:var(--f-display); font-size:1.3rem; display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; color:var(--on-vivid)}
+.rcol.v{border-color:var(--verd)} .rcol.v h3{background:var(--verd)}
+.rcol.t{border-color:var(--taronja)} .rcol.t h3{background:var(--taronja)}
+table{width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums}
+th{font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); text-align:left; padding:6px 6px; border-bottom:1.5px solid var(--line)}
+td{padding:8px 6px; border-bottom:1px solid var(--line); font-size:1.15rem}
+td .dot{display:inline-block; width:.7em; height:.7em; border-radius:50%; background:var(--tc); margin-right:.35em}
+tr.invalid td{color:var(--muted); text-decoration:line-through}
+tr.invalid td.keep{text-decoration:none}
+.pill{display:inline-block; border-radius:999px; padding:2px 10px; font-size:.9rem; font-weight:700; background:var(--fog)}
+.pill.best{background:var(--accent); color:var(--on-accent)}
+.chk{border:2px solid var(--line); background:var(--surface); border-radius:999px; padding:4px 12px; font-weight:700}
+.chk.ok{border-color:var(--verd)}
+.chk.no{border-color:var(--bad); color:var(--bad); background:var(--bad-soft)}
+.chk, .pill, td.keep{white-space:nowrap}
+.chk.pend{border-color:var(--accent); color:var(--accent); background:var(--accent-soft)}
+.ptable{border-collapse:collapse; margin:6px 0 14px; font-size:1.15rem}
+.ptable th, .ptable td{border:1px solid var(--line); padding:8px 12px; text-align:left}
+.ptable th{font-size:.8rem}
+.footbar{display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; align-items:center}
+.footbar .msg{margin-right:auto}
+.sol{grid-column:1/-1; background:var(--surface); border-radius:var(--r); border:2px solid var(--accent-soft); padding:12px 14px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.sol ol{margin:6px 0 0; padding-left:1.4em; font-size:1.4rem; font-variant-numeric:tabular-nums; line-height:1.6}
+
+/* Cursa */
+.race{flex:1; min-height:0; overflow:auto; background:var(--surface); border-radius:var(--r); border:1.5px solid var(--line); padding:12px 14px; display:flex; flex-direction:column; gap:6px}
+.lane{display:grid; grid-template-columns:48px minmax(0,1fr) var(--ptsw,54px); align-items:center; gap:8px}
+.lane .pts{display:flex; align-items:center; gap:6px; flex-wrap:nowrap; white-space:nowrap}
+.lane .pn{min-width:1.4em; text-align:center}
+.lane .adj{font-size:.85rem; font-weight:700; border-radius:999px; padding:1px 8px; background:var(--fog); color:var(--ink)}
+.adjb{width:42px; height:42px; flex:none; border-radius:12px; border:2px solid var(--ink); background:var(--surface); color:var(--ink); font-size:1.5rem; font-weight:700; line-height:1; display:grid; place-items:center}
+.adjb:disabled{opacity:.3}
+.race.adjusting{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+#adjBtn[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--on-accent)}
+.lane .ln{font-family:var(--f-display); font-weight:700; font-size:1.3rem; text-align:right; display:flex; align-items:center; justify-content:flex-end; gap:6px}
+.lane .ln i{width:.6em; height:.6em; border-radius:50%; background:var(--tc)}
+.lane .pts{font-weight:700; font-variant-numeric:tabular-nums; text-align:left}
+.lane .plus{color:var(--accent); font-size:.9rem}
+.strip{position:relative; height:clamp(34px,6.2vh,58px); border-radius:12px; background:repeating-linear-gradient(90deg, var(--fog) 0 calc(var(--cell) - 2px), var(--surface) calc(var(--cell) - 2px) var(--cell)); overflow:hidden; border:1.5px solid var(--line)}
+.finish{position:absolute; right:0; top:0; bottom:0; width:12px; background:repeating-linear-gradient(0deg, var(--ink) 0 6px, var(--surface) 6px 12px)}
+.camel{position:absolute; top:4%; height:92%; aspect-ratio:68/48; max-width:100%; transition:left 1.4s cubic-bezier(.3,.7,.3,1); color:var(--tc)}
+.raceinfo{display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; color:var(--on-bg-muted)}
+.banner{font-family:var(--f-display); font-size:clamp(1.4rem,3vw,2.2rem); font-weight:700; color:var(--on-bg)}
+
+/* Panells */
+.panel{flex:1; min-height:0; overflow:auto; background:var(--surface); border-radius:var(--r); border:1px solid var(--line); padding:16px 18px}
+.panel h2{font-family:var(--f-display); margin:0 0 10px; font-size:1.6rem}
+.panel h3{margin:18px 0 8px; font-size:1.1rem}
+.form{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:10px 22px}
+.form label{display:flex; justify-content:space-between; align-items:center; gap:10px; padding:6px 0; border-bottom:1px dashed var(--line)}
+.form input[type=number], .form select{font:inherit; width:7.5em; padding:6px 8px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--ink)}
+.form input[type=checkbox]{width:22px; height:22px; accent-color:var(--accent)}
+.help{max-width:70ch; font-size:1.2rem; line-height:1.55}
+.help li{margin:6px 0}
+.note{color:var(--muted); font-size:.95rem; max-width:80ch}
+.confirmrow{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:10px}
+
+@media (max-width:760px), (max-height:560px){
+  .app{height:auto; min-height:100%}
+  .view{flex:none}
+  .stage{grid-template-columns:1fr}
+  .race, .results, .panel{flex:none; overflow:visible}
+  .results, .sol{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important; transition:none!important} }
+</style>
+</head>
+<body>
+
+
+<div class="app">
+  <div class="franja" aria-hidden="true"></div>
+  <header class="bar">
+    <div class="brand">Xifres i camells <small id="roundLbl">Ronda 0</small></div>
+    <nav class="tabs" aria-label="Vistes">
+      <button class="tab" data-view="ronda" aria-pressed="true">Ronda</button>
+      <button class="tab" data-view="resultats" aria-pressed="false">Resultats</button>
+      <button class="tab" data-view="cursa" aria-pressed="false" id="tabCursa">Cursa</button>
+      <button class="tab" data-view="com" aria-pressed="false">Com es juga</button>
+      <button class="tab" data-view="configura" aria-pressed="false">Configura</button>
+    </nav>
+    <button class="iconbtn" id="modeBtn" title="Canvia entre el mode clar i el fosc">Mode fosc</button>
+    <button class="iconbtn" id="fsBtn" title="Pantalla completa">Pantalla completa</button>
+  </header>
+
+  <!-- RONDA -->
+  <section class="view" id="v-ronda">
+    <div class="stage">
+      <div class="left">
+        <div>
+          <div class="label" id="tilesLbl">Les fitxes</div>
+          <div class="tiles" id="tiles"></div>
+        </div>
+        <div class="picker" id="picker" hidden>
+          <button class="bigbtn" id="pickSmall">Petita</button>
+          <button class="bigbtn alt" id="pickBig">Gran</button>
+          <span class="msg">Demaneu les fitxes una a una.</span>
+        </div>
+        <div class="targets" id="targets">
+          <div class="target v" id="cardV"><span class="what" id="wV">Verd · dues xifres</span><span class="num" id="tV">—</span></div>
+          <div class="target t" id="cardT"><span class="what" id="wT">Taronja · tres xifres</span><span class="num" id="tT">—</span></div>
+        </div>
+        <p class="msg" id="stageMsg">Premeu «Nova ronda» per treure les fitxes.</p>
+      </div>
+      <div class="clock">
+        <div class="ring" id="ring">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="52"/><circle class="prog" id="prog" cx="60" cy="60" r="52"/></svg>
+          <div class="time" id="time">2:00</div>
+        </div>
+        <div class="chips" id="secsChips" aria-label="Temps per ronda"></div>
+        <div class="ctrls">
+          <button class="ctrl primary" id="newBtn">Nova ronda</button>
+          <button class="ctrl" id="startBtn" disabled>Comença</button>
+          <button class="ctrl" id="addBtn" disabled>+30 s</button>
+          <button class="ctrl" id="endBtn" disabled>Temps!</button>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="label" style="margin-bottom:6px">Pissarres · premeu la vostra quan tingueu el resultat escrit</div>
+      <div class="teams locked" id="teams"></div>
+    </div>
+  </section>
+
+  <!-- RESULTATS -->
+  <section class="view" id="v-resultats" hidden>
+    <div class="results" id="results"></div>
+    <div class="footbar">
+      <span class="msg" id="resMsg"></span>
+      <button class="ctrl" id="solBtn">Ensenya una solució</button>
+      <button class="ctrl primary" id="applyBtn">Mou els camells</button>
+    </div>
+  </section>
+
+  <!-- CURSA -->
+  <section class="view" id="v-cursa" hidden>
+    <div class="raceinfo"><span id="raceInfo"></span><span class="banner" id="banner"></span></div>
+    <div class="race" id="race"></div>
+    <div class="footbar">
+      <span class="msg" id="raceMsg">La cursa és un joc: no compta per a res.</span>
+      <button class="ctrl" id="adjBtn" aria-pressed="false">Ajusta caselles</button>
+      <button class="ctrl primary" id="newBtn2">Nova ronda</button>
+    </div>
+  </section>
+
+  <!-- COM ES JUGA -->
+  <section class="view" id="v-com" hidden>
+    <div class="panel">
+      <h2>Com es juga</h2>
+      <ol class="help">
+        <li>Cada ronda surten unes fitxes i dos números per aconseguir: el <b>verd</b> i el <b>taronja</b>. Trieu-ne un.</li>
+        <li>Podeu sumar, restar, multiplicar i dividir. Cada fitxa es fa servir com a molt una vegada. No cal fer-les servir totes.</li>
+        <li id="ruleNat">Tots els resultats han de ser nombres naturals: cap resta que doni negatiu ni cap divisió que no sigui exacta.</li>
+        <li>Escriviu a la pissarra <b>una operació a cada línia</b>: «50 × 4 = 200», a sota «200 + 7 = 207». Encercleu el resultat final. <b>Sense operacions a la pissarra, el resultat no compta.</b></li>
+        <li>Quan ho tingueu escrit, ve a la pantalla un de l'equip que no és qui escriu. Prem el número de la vostra pissarra, tria el color, escriu el número i marca «Les operacions són a la pissarra». <span id="rulePad"></span><b>Un cop desat, no es pot canviar.</b></li>
+        <li>Cada equip desa <b>un sol resultat</b> per ronda: el verd o el taronja. Si no hi arribeu exactament, val acostar-s'hi. Compta la distància per qualsevol costat.</li>
+        <li>En acabar el temps, <b>tapeu els retoladors</b>. L'equip de la vostra esquerra comprova la vostra pissarra: només fitxes de la ronda, i cada una com a molt un cop; cada línia ben feta; l'última línia dona el número desat. <span id="ruleEx">Els resultats exactes, els comprova el professor.</span></li>
+        <li id="ruleRace">Els camells avancen segons com us hi hàgiu acostat. Avancen tots els equips que s'hi acostin prou, no només el millor.</li>
+      </ol>
+      <div id="ptWrap"></div>
+      <p class="note">La cursa és un joc: no compta per a res.</p>
+    </div>
+  </section>
+
+  <!-- CONFIGURA -->
+  <section class="view" id="v-configura" hidden>
+    <div class="panel">
+      <h2>Configura</h2>
+      <form id="cfgForm" class="form" onsubmit="return false">
+        <label for="c-fons">Mode de pantalla <select id="c-fons"><option value="clar">clar</option><option value="fosc">fosc</option><option value="blau">blau intens</option><option value="auto">automàtic (el de l'ordinador)</option></select></label>
+        <label for="c-objs">Objectius de cada ronda <select id="c-objs"><option value="dos">els dos (verd i taronja)</option><option value="v">només el verd</option><option value="t">només el taronja</option></select></label>
+        <label for="c-teams">Pissarres (equips) <input id="c-teams" type="number" min="2" max="14"></label>
+        <label for="c-secs">Temps per ronda (segons) <input id="c-secs" type="number" min="20" max="600" step="10"></label>
+        <label for="c-nTiles">Nombre de fitxes <input id="c-nTiles" type="number" min="3" max="6"></label>
+        <label for="c-nBig">Fitxes grans (25, 50, 75, 100) <select id="c-nBig"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="r">a l'atzar (0-2)</option></select></label>
+        <label for="c-pick">Qui treu les fitxes <select id="c-pick"><option value="atzar">l'ordinador</option><option value="classe">la classe (petita / gran)</option></select></label>
+        <label for="c-mode">Nombres <select id="c-mode"><option value="nat">naturals</option><option value="int">enters</option></select></label>
+        <label for="c-negTiles">Fitxes negatives (mode enters) <input id="c-negTiles" type="number" min="0" max="6"></label>
+        <label for="c-sign">Signe dels objectius <select id="c-sign"><option value="pos">positius</option><option value="neg">negatius</option><option value="tots">positius i negatius</option></select></label>
+        <label for="c-opP">Suma <input id="c-opP" type="checkbox"></label>
+        <label for="c-opM">Resta <input id="c-opM" type="checkbox"></label>
+        <label for="c-opX">Multiplicació <input id="c-opX" type="checkbox"></label>
+        <label for="c-opD">Divisió <input id="c-opD" type="checkbox"></label>
+        <p class="note" id="signNote" style="grid-column:1/-1;margin:0">Els objectius negatius només surten amb «Nombres: enters»: amb naturals no hi pot haver cap resultat negatiu.</p>
+        <label for="c-gMin">Verd: des de <input id="c-gMin" type="number" min="1" max="9999"></label>
+        <label for="c-gMax">Verd: fins a <input id="c-gMax" type="number" min="1" max="9999"></label>
+        <label for="c-gSteps">Verd: operacions mínimes <select id="c-gSteps"><option>1</option><option>2</option><option>3</option></select></label>
+        <label for="c-tMin">Taronja: des de <input id="c-tMin" type="number" min="1" max="9999"></label>
+        <label for="c-tMax">Taronja: fins a <input id="c-tMax" type="number" min="1" max="9999"></label>
+        <label for="c-tSteps">Taronja: operacions mínimes <select id="c-tSteps"><option>1</option><option>2</option><option>3</option></select></label>
+        <label for="c-hide">Amaga els resultats fins al final <input id="c-hide" type="checkbox"></label>
+        <label for="c-vol">So en acabar el temps <select id="c-vol"><option value="fort">normal</option><option value="fluix">fluix</option><option value="cap">sense so</option></select></label>
+        <label for="c-prova">Escolta com sona <button type="button" class="ctrl" id="c-prova">Prova el so</button></label>
+        <label for="c-padSecs">Temps per desar al teclat (segons; 0 = sense límit) <input id="c-padSecs" type="number" min="0" max="60" step="5"></label>
+        <label for="c-tick">Al teclat, cal marcar «Les operacions són a la pissarra» <input id="c-tick" type="checkbox"></label>
+        <label for="c-chkEx">Els exactes, els comprova el professor abans de moure els camells <input id="c-chkEx" type="checkbox"></label>
+      </form>
+
+      <h3>Cursa de camells</h3>
+      <form id="raceForm" class="form" onsubmit="return false">
+        <label for="c-race">Amb cursa <input id="c-race" type="checkbox"></label>
+        <label for="c-track">Caselles fins a l'oasi <input id="c-track" type="number" min="5" max="40"></label>
+        <label for="c-gEx">Verd exacte: caselles <input id="c-gEx" type="number" min="0" max="9"></label>
+        <label for="c-gNearD">Verd: a prop vol dir a … o menys <input id="c-gNearD" type="number" min="0" max="50"></label>
+        <label for="c-gNear">Verd a prop: caselles <input id="c-gNear" type="number" min="0" max="9"></label>
+        <label for="c-tEx">Taronja exacte: caselles <input id="c-tEx" type="number" min="0" max="9"></label>
+        <label for="c-t5D">Taronja: a prop vol dir a … o menys <input id="c-t5D" type="number" min="0" max="100"></label>
+        <label for="c-t5">Taronja a prop: caselles <input id="c-t5" type="number" min="0" max="9"></label>
+        <label for="c-t10D">Taronja: una mica lluny vol dir a … o menys <input id="c-t10D" type="number" min="0" max="200"></label>
+        <label for="c-t10">Taronja una mica lluny: caselles <input id="c-t10" type="number" min="0" max="9"></label>
+        <label for="c-bonus">El millor de la ronda: caselles de més <input id="c-bonus" type="number" min="0" max="9"></label>
+      </form>
+      <div class="confirmrow">
+        <button class="ctrl" id="resetRace">Torna a començar la cursa</button>
+        <span id="resetConfirm" hidden>Segur? Els camells tornen a la sortida. <button class="ctrl primary" id="resetYes">Sí, torna a començar</button> <button class="ctrl" id="resetNo">No</button></span>
+      </div>
+      <p class="note">Els objectius sempre es poden aconseguir amb les fitxes de la ronda: l'applet ho comprova abans d'ensenyar-los. «Operacions mínimes» vol dir que l'objectiu no surt amb menys operacions. Els resultats, el temps i la cursa es desen en aquest navegador.</p>
+    </div>
+  </section>
+</div>
+
+<!-- Teclat de l'equip -->
+<div class="overlay" id="pad" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="padTitle">
+    <div class="padhead"><h2 id="padTitle">Pissarra 1</h2><span class="padleft" id="padLeft"></span></div>
+    <div class="padbar" id="padBar" aria-hidden="true"><i id="padBarI"></i></div>
+    <div class="choose">
+      <button class="v" id="padV" aria-pressed="false">Verd</button>
+      <button class="t" id="padT" aria-pressed="false">Taronja</button>
+    </div>
+    <div class="display" id="padDisp" aria-live="polite"></div>
+    <div class="keys" id="keys"></div>
+    <button type="button" class="oncheck" id="padOk" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Les operacions són a la pissarra</span></button>
+    <p class="msg" id="padMsg">Trieu el color, escriviu el número i marqueu la casella.</p>
+    <div class="row">
+      <button class="bigbtn alt" id="padCancel">Enrere</button>
+      <button class="bigbtn" id="padSave" disabled>Desa</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// SOLVER-START
+const MINUS = '−';
+function fmtNum(n, second){ if(n<0){ const s = MINUS + Math.abs(n); return second ? '(' + s + ')' : s; } return String(n); }
+function fmtStep(st){ return fmtNum(st[0], false) + ' ' + st[1] + ' ' + fmtNum(st[2], true) + ' = ' + fmtNum(st[3], false); }
+function combine(a, b, ops, ints){
+  const out = [];
+  if(ops['+']){ const r = a + b; if(r !== 0 && (ints || r > 0)) out.push([a, '+', b, r]); }
+  if(ops['-']){
+    if(ints){ if(a !== b){ out.push([a, MINUS, b, a - b]); out.push([b, MINUS, a, b - a]); } }
+    else { if(a > b) out.push([a, MINUS, b, a - b]); else if(b > a) out.push([b, MINUS, a, b - a]); }
+  }
+  if(ops['x']){ if(a !== 1 && b !== 1){ const r = a * b; if(r !== 0 && (ints || r > 0)) out.push([a, '×', b, r]); } }
+  if(ops[':']){
+    if(b !== 0 && Math.abs(b) !== 1 && a % b === 0){ const r = a / b; if(r !== 0) out.push([a, ':', b, r]); }
+    if(a !== 0 && Math.abs(a) !== 1 && b % a === 0 && a !== b){ const r = b / a; if(r !== 0) out.push([b, ':', a, r]); }
+  }
+  return out;
+}
+function shallowSteps(nums, ops, ints){
+  const m = new Map();
+  const put = (v, d) => { if(!m.has(v) || m.get(v) > d) m.set(v, d); };
+  nums.forEach(v => put(v, 0));
+  for(let i=0;i<nums.length;i++) for(let j=i+1;j<nums.length;j++){
+    for(const s of combine(nums[i], nums[j], ops, ints)){
+      put(s[3], 1);
+      for(let k=0;k<nums.length;k++){ if(k===i||k===j) continue;
+        for(const s2 of combine(s[3], nums[k], ops, ints)) put(s2[3], 2);
+      }
+    }
+  }
+  return m;
+}
+function solveAll(nums, ops, ints, budgetMs){
+  const best = new Map();
+  const seen = new Set();
+  const t0 = Date.now(); let stop = false;
+  nums.forEach(v => { if(!best.has(v)) best.set(v, []); });
+  function rec(vals, steps){
+    if(vals.length < 2 || stop) return;
+    if(Date.now() - t0 > budgetMs){ stop = true; return; }
+    const key = vals.slice().sort((x,y)=>x-y).join(',');
+    if(seen.has(key)) return; seen.add(key);
+    for(let i=0;i<vals.length;i++) for(let j=i+1;j<vals.length;j++){
+      const rest = vals.filter((_,k)=>k!==i&&k!==j);
+      for(const s of combine(vals[i], vals[j], ops, ints)){
+        const ns = steps.concat([s]);
+        const prev = best.get(s[3]);
+        if(!prev || prev.length > ns.length) best.set(s[3], ns);
+        rec(rest.concat([s[3]]), ns);
+      }
+    }
+  }
+  rec(nums.slice(), []);
+  return {best, complete: !stop};
+}
+// SOLVER-END
+
+// ---------- Estat ----------
+const DEF = {teams:10, secs:120, nTiles:6, nBig:'1', pick:'atzar', mode:'nat', negTiles:2, sign:'pos', objs:'dos', fons:'clar',
+  opP:true, opM:true, opX:true, opD:true, gMin:10, gMax:99, gSteps:'2', tMin:101, tMax:999, tSteps:'3',
+  hide:true, vol:'fort', race:true, track:15, gEx:2, gNearD:2, gNear:1, tEx:3, t5D:5, t5:2, t10D:10, t10:1, bonus:1, padSecs:15, tick:true, chkEx:true};
+const store = {
+  get(k){ try{ const v = localStorage.getItem('xifres-camells:'+k); return v ? JSON.parse(v) : null; }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem('xifres-camells:'+k, JSON.stringify(v)); }catch(e){} }
+};
+const cfg = Object.assign({}, DEF, store.get('cfg') || {});
+if(typeof cfg.negTargets === 'boolean'){ cfg.sign = cfg.negTargets ? 'tots' : 'pos'; delete cfg.negTargets; }
+if(cfg.fons === 'blanc') cfg.fons = 'clar'; // la v0.3 deia «blanc»; el clar torna al fons del gestor
+if(typeof cfg.sound === 'boolean'){ cfg.vol = cfg.sound ? 'fort' : 'cap'; delete cfg.sound; }
+// Un color per equip, de la paleta del gestor de sessió; sense el verd ni el taronja dels objectius
+const TEAM_COLORS = ['#4361EE','#F15BB5','#FFB703','#9B5DE5','#4CC9F0','#FF6B6B','#80B918','#118AB2','#B5179E','#8D99AE'];
+const tc = n => TEAM_COLORS[(n-1) % TEAM_COLORS.length];
+const S = {round:0, tiles:[], bigFlags:[], targets:{v:null,t:null}, sols:{v:null,t:null}, phase:'idle',
+  left:cfg.secs, total:cfg.secs, regs:[], timer:null, applied:false, showSol:false,
+  race: store.get('race') || {pos:[], last:[]}, pickPool:null};
+function saveRace(){ store.set('race', S.race); }
+function fitRace(){ const n = +cfg.teams; if(!Array.isArray(S.race.adj)) S.race.adj = [];
+  while(S.race.pos.length < n){ S.race.pos.push(0); S.race.last.push(0); } while(S.race.adj.length < n) S.race.adj.push(0);
+  S.race.pos.length = n; S.race.last.length = n; S.race.adj.length = n; }
+/* Ajust del professor: treu o afegeix caselles a una pissarra en qualsevol moment.
+   Queda a la vista («ajust −2») fins al moviment següent dels camells, perquè la classe vegi que hi ha hagut un ajust. */
+let adjusting = false;
+function adjust(i, d){ const L = +cfg.track; const p = S.race.pos[i] || 0; const np = Math.max(0, Math.min(L, p + d)); if(np === p) return;
+  S.race.pos[i] = np; S.race.adj[i] = (S.race.adj[i] || 0) + (np - p); saveRace(); renderRace(); }
+function setAdjusting(on){ adjusting = on; $('adjBtn').setAttribute('aria-pressed', on); $('adjBtn').textContent = on ? 'Fet' : 'Ajusta caselles';
+  $('raceMsg').textContent = on ? 'Toqueu − o + per treure o afegir una casella, i digueu per què.' : 'La cursa és un joc: no compta per a res.'; renderRace(); }
+fitRace();
+
+const $ = id => document.getElementById(id);
+const ops = () => ({'+':cfg.opP, '-':cfg.opM, 'x':cfg.opX, ':':cfg.opD});
+const ints = () => cfg.mode === 'int';
+
+// ---------- Fitxes i objectius ----------
+function newPool(){ const small=[]; for(let i=1;i<=10;i++){ small.push(i,i); } return {small, big:[25,50,75,100]}; }
+function takeRand(arr){ const i = Math.floor(Math.random()*arr.length); return arr.splice(i,1)[0]; }
+function drawTiles(){
+  const pool = newPool(); const n = +cfg.nTiles;
+  let k = cfg.nBig === 'r' ? Math.floor(Math.random()*3) : +cfg.nBig; k = Math.min(k, n, 4);
+  const tiles = [], big = [];
+  for(let i=0;i<k;i++){ tiles.push(takeRand(pool.big)); big.push(true); }
+  for(let i=k;i<n;i++){ tiles.push(takeRand(pool.small)); big.push(false); }
+  return applyNeg(tiles, big);
+}
+function applyNeg(tiles, big){
+  if(ints() && +cfg.negTiles > 0){
+    const idx = tiles.map((_,i)=>i).filter(i=>!big[i]);
+    for(let c=0; c<+cfg.negTiles && idx.length; c++){ const i = takeRand(idx); tiles[i] = -tiles[i]; }
+  }
+  return {tiles, big};
+}
+function inRange(v, lo, hi){
+  if(!ints()) return v > 0 && v >= lo && v <= hi;
+  if(cfg.sign === 'pos' && v < 0) return false;
+  if(cfg.sign === 'neg' && v > 0) return false;
+  const a = Math.abs(v); return a >= lo && a <= hi;
+}
+const useV = () => cfg.objs !== 't', useT = () => cfg.objs !== 'v';
+function pickTargets(tiles){
+  const o = ops(), I = ints();
+  const sh = shallowSteps(tiles, o, I);
+  const all = solveAll(tiles, o, I, 2500).best;
+  const minOf = v => sh.has(v) ? sh.get(v) : 3;
+  const cand = (lo, hi, st) => [...all.keys()].filter(v => inRange(v, lo, hi) && minOf(v) >= st);
+  const choose = (lo, hi, st) => { let c = cand(lo, hi, st); for(let s=st-1; !c.length && s>=1; s--) c = cand(lo, hi, s); return c.length ? c[Math.floor(Math.random()*c.length)] : null; };
+  const v = useV() ? choose(+cfg.gMin, +cfg.gMax, +cfg.gSteps) : null;
+  const t = useT() ? choose(+cfg.tMin, +cfg.tMax, +cfg.tSteps) : null;
+  if((useV() && v === null) || (useT() && t === null)) return null;
+  return {v, t, sv: v===null ? null : all.get(v), st: t===null ? null : all.get(t)};
+}
+
+// ---------- Ronda ----------
+function resetRoundState(){ S.regs = []; S.applied = false; S.showSol = false; S.targets = {v:null,t:null}; S.sols = {v:null,t:null}; stopTimer(); S.total = S.left = +cfg.secs; }
+function newRound(){
+  if(!(cfg.opP||cfg.opM||cfg.opX||cfg.opD)){ setMsg('Activeu com a mínim una operació a «Configura».', true); return; }
+  resetRoundState(); S.round++;
+  if(cfg.pick === 'classe'){
+    S.phase = 'picking'; S.tiles = []; S.bigFlags = []; S.pickPool = newPool();
+    setMsg('La classe demana les fitxes: petita o gran.');
+  } else {
+    let r = null, tries = 0, d;
+    while(!r && tries < 40){ d = drawTiles(); r = pickTargets(d.tiles); tries++; }
+    if(!r){ setMsg('Amb aquesta configuració no surten objectius. Canvieu els intervals a «Configura».', true); S.phase='idle'; render(); return; }
+    S.tiles = d.tiles; S.bigFlags = d.big; setTargets(r); S.phase = 'ready';
+    setMsg('Quan tothom hagi copiat les fitxes i els objectius, premeu «Comença».');
+  }
+  show('ronda'); render(true);
+}
+function setTargets(r){ S.targets = {v:r.v, t:r.t}; S.sols = {v:r.sv, t:r.st}; }
+function pick(isBig){
+  if(S.phase !== 'picking') return;
+  const n = +cfg.nTiles; if(S.tiles.length >= n) return;
+  const bigLeft = S.pickPool.big.length;
+  if(isBig && !bigLeft){ setMsg('Ja no queden fitxes grans.', true); return; }
+  S.tiles.push(isBig ? takeRand(S.pickPool.big) : takeRand(S.pickPool.small)); S.bigFlags.push(isBig);
+  if(S.tiles.length === n){
+    const d = applyNeg(S.tiles.slice(), S.bigFlags.slice()); S.tiles = d.tiles;
+    const r = pickTargets(S.tiles);
+    if(!r){ S.phase = 'nopick'; setMsg('Amb aquestes fitxes no surt cap objectiu vàlid. Premeu «Nova ronda» i torneu a triar.', true); }
+    else { setTargets(r); S.phase = 'ready'; setMsg('Quan tothom hagi copiat les fitxes i els objectius, premeu «Comença».'); }
+  }
+  render(true);
+}
+
+// ---------- Rellotge ----------
+let wakeLock = null;
+function startTimer(){
+  if(S.phase !== 'ready' && S.phase !== 'paused') return;
+  audioOn(); // el navegador només deixa sonar si el context s'ha obert amb un clic
+  S.phase = 'running'; setMsg('Escriviu les operacions a la pissarra, una a cada línia.');
+  try{ navigator.wakeLock && navigator.wakeLock.request('screen').then(w=>wakeLock=w).catch(()=>{}); }catch(e){}
+  S.timer = setInterval(()=>{ S.left--; if(S.left <= 0){ S.left = 0; endTime(); } renderClock(); }, 1000);
+  render();
+}
+function pauseTimer(){ if(S.phase !== 'running') return; stopTimer(); S.phase = 'paused'; setMsg('Temps aturat.'); render(); }
+function stopTimer(){ if(S.timer){ clearInterval(S.timer); S.timer = null; } }
+function addTime(){ if(S.phase==='running'||S.phase==='paused'){ S.left += 30; S.total = Math.max(S.total, S.left); renderClock(); } }
+function endTime(){
+  stopTimer(); if(S.phase === 'ended') return;
+  S.phase = 'ended'; closePad(); chime();
+  try{ wakeLock && wakeLock.release(); }catch(e){}
+  setMsg('Temps! L\'equip del costat comprova les operacions.');
+  render(); setTimeout(()=>show('resultats'), 900);
+}
+let actx = null;
+/* La mateixa campaneta que el gestor de sessió: tres notes d'un acord major (sol, do, mi), tons purs amb dos harmònics febles,
+   atac suau, cua llarga i un filtre que treu l'estridència. Només sona en acabar el temps. */
+function audioOn(){ try{ actx = actx || new (window.AudioContext || window.webkitAudioContext)(); if(actx.state === 'suspended') actx.resume(); }catch(e){} }
+function campaneta(freq, t0, vol, dur){
+  const o1 = actx.createOscillator(), o2 = actx.createOscillator(), o3 = actx.createOscillator();
+  const g = actx.createGain(), g2 = actx.createGain(), g3 = actx.createGain(), lp = actx.createBiquadFilter();
+  o1.type = o2.type = o3.type = 'sine';
+  o1.frequency.value = freq; o2.frequency.value = freq*2; o3.frequency.value = freq*3;
+  g2.gain.value = 0.22; g3.gain.value = 0.06;
+  lp.type = 'lowpass'; lp.frequency.value = 2200; lp.Q.value = 0.4;
+  g.gain.setValueAtTime(0.0001, t0);
+  g.gain.exponentialRampToValueAtTime(vol, t0 + 0.03);
+  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  o1.connect(g); o2.connect(g2).connect(g); o3.connect(g3).connect(g);
+  g.connect(lp).connect(actx.destination);
+  [o1,o2,o3].forEach(o => { o.start(t0); o.stop(t0 + dur + 0.05); });
+}
+function chime(){
+  const vol = cfg.vol === 'fluix' ? 0.05 : cfg.vol === 'cap' ? 0 : 0.14;
+  if(!vol) return;
+  try{ audioOn(); const t = actx.currentTime + 0.02; [392.00, 523.25, 659.25].forEach((f,i) => campaneta(f, t + i*0.32, vol, 2.2)); }catch(e){}
+}
+
+// ---------- Teclat dels equips ----------
+let pad = {team:null, col:null, txt:''};
+function openPad(team){
+  if(S.phase !== 'running'){ setMsg(S.phase==='ready' ? 'Encara no: espereu que comenci el temps.' : 'Ara no es poden desar resultats.', true); return; }
+  if(S.regs.some(r=>r.team===team)){ setMsg('La pissarra '+team+' ja ha desat el seu resultat.', true); return; }
+  pad = {team, col:null, txt:'', ok:false, left:+cfg.padSecs}; $('padTitle').textContent = 'Pissarra ' + team; document.querySelector('#pad .sheet').style.setProperty('--tc', tc(team));
+  $('padV').textContent = 'Verd · ' + fmtNum(S.targets.v); $('padT').textContent = 'Taronja · ' + fmtNum(S.targets.t);
+  $('padV').hidden = S.targets.v === null; $('padT').hidden = S.targets.t === null;
+  if(S.targets.v === null) pad.col = 't'; else if(S.targets.t === null) pad.col = 'v';
+  $('padOk').hidden = !cfg.tick;
+  $('padMsg').textContent = cfg.tick ? 'Trieu el color, escriviu el número i marqueu la casella.' : 'Trieu el color i escriviu el número que us ha sortit.';
+  buildKeys(); renderPad(); $('pad').hidden = false; startPadTimer(); $('padV').focus();
+}
+function closePad(){ stopPadTimer(); $('pad').hidden = true; pad.team = null; }
+/* Temps per desar: si s'acaba, el teclat es tanca sense desar res i l'equip hi pot tornar mentre duri la ronda.
+   No es desa mai sol, perquè un número a mig escriure (22 per 222) no es podria canviar. */
+let padTimer = null;
+function startPadTimer(){
+  stopPadTimer(); const T = +cfg.padSecs;
+  $('padBar').hidden = $('padLeft').hidden = !T; if(!T) return;
+  pad.left = T; const i = $('padBarI'); i.style.transition = 'none'; i.style.width = '100%'; void i.offsetWidth; i.style.transition = '';
+  renderPadTime();
+  padTimer = setInterval(()=>{ pad.left--; renderPadTime(); if(pad.left <= 0) padTimeout(); }, 1000);
+}
+function stopPadTimer(){ if(padTimer){ clearInterval(padTimer); padTimer = null; } }
+function renderPadTime(){
+  const T = +cfg.padSecs; if(!T) return; const low = pad.left <= 5;
+  $('padLeft').textContent = Math.max(0, pad.left) + ' s'; $('padLeft').classList.toggle('low', low); $('padBar').classList.toggle('low', low);
+  $('padBarI').style.width = Math.max(0, 100*pad.left/T) + '%';
+}
+function padTimeout(){ const t = pad.team; closePad(); if(S.phase === 'running') setMsg('Pissarra ' + t + ': s\'ha acabat el temps per desar. Torneu-hi quan us toqui.', true); }
+function buildKeys(){
+  const k = $('keys'); k.innerHTML = '';
+  const labels = ['1','2','3','4','5','6','7','8','9', ints() ? '±' : '', '0', '⌫'];
+  labels.forEach(l=>{ const b = document.createElement('button'); b.type='button'; b.textContent = l; if(!l){ b.disabled = true; b.style.visibility='hidden'; } b.addEventListener('click', ()=>padKey(l)); k.appendChild(b); });
+}
+function padKey(l){
+  if(l === '⌫'){ pad.txt = pad.txt.slice(0,-1); }
+  else if(l === '±'){ pad.txt = pad.txt.startsWith('-') ? pad.txt.slice(1) : '-' + pad.txt; }
+  else if(/\d/.test(l)){ const digits = pad.txt.replace('-',''); if(digits.length < 5 && !(digits === '0')) pad.txt += l; }
+  renderPad();
+}
+function renderPad(){
+  $('padV').setAttribute('aria-pressed', pad.col==='v'); $('padT').setAttribute('aria-pressed', pad.col==='t');
+  const n = parseInt(pad.txt, 10);
+  $('padDisp').textContent = pad.txt ? fmtNum(isNaN(n) ? 0 : n) : '';
+  $('padOk').setAttribute('aria-pressed', !!pad.ok); $('padOk').querySelector('.box').textContent = pad.ok ? '✓' : '';
+  $('padSave').disabled = !(pad.col && pad.txt && !isNaN(n) && (pad.ok || !cfg.tick));
+}
+function savePad(){
+  const n = parseInt(pad.txt, 10); if(!pad.col || isNaN(n) || S.phase !== 'running' || (cfg.tick && !pad.ok)) return;
+  const exact = n === S.targets[pad.col];
+  // valid: true = bé, false = no; null = exacte pendent que el comprovi el professor
+  S.regs.push({team:pad.team, col:pad.col, value:n, order:S.regs.length+1, valid: exact && cfg.chkEx ? null : true});
+  closePad(); setMsg('Pissarra '+S.regs[S.regs.length-1].team+' desada.'); render();
+}
+
+// ---------- Punts ----------
+function dist(r){ return Math.abs(r.value - S.targets[r.col]); }
+function basePts(r){
+  if(r.valid === false) return 0; const d = dist(r);
+  if(r.col === 'v'){ if(d===0) return +cfg.gEx; if(d <= +cfg.gNearD) return +cfg.gNear; return 0; }
+  if(d===0) return +cfg.tEx; if(d <= +cfg.t5D) return +cfg.t5; if(d <= +cfg.t10D) return +cfg.t10; return 0;
+}
+function bestReg(){
+  const ok = S.regs.filter(r=>r.valid !== false && basePts(r) > 0);
+  const by = col => ok.filter(r=>r.col===col).sort((a,b)=>dist(a)-dist(b) || a.order-b.order)[0];
+  return by('t') || by('v') || null;
+}
+function points(){
+  const b = bestReg(); const m = new Map();
+  S.regs.forEach(r=>m.set(r.team, basePts(r) + (b && b.team===r.team ? +cfg.bonus : 0)));
+  return {m, best:b};
+}
+function applyRace(){
+  if(S.applied || S.phase !== 'ended') return;
+  if(S.regs.some(r=>r.valid === null)){ renderResults(); return; }
+  fitRace(); const {m} = points(); const L = +cfg.track;
+  S.race.last = S.race.pos.map(()=>0); S.race.adj = S.race.pos.map(()=>0);
+  m.forEach((p, team)=>{ const i = team-1; if(i < S.race.pos.length){ S.race.last[i] = p; S.race.pos[i] = Math.min(L, S.race.pos[i] + p); } });
+  S.applied = true; saveRace(); show('cursa'); render();
+}
+
+// ---------- Pintar ----------
+function setMsg(t, warn){ const el = $('stageMsg'); el.textContent = t; el.classList.toggle('warn', !!warn); }
+let lastTilesKey = '';
+function render(flip){
+  $('roundLbl').textContent = 'Ronda ' + S.round;
+  $('tabCursa').hidden = !cfg.race;
+  // fitxes
+  const n = +cfg.nTiles, wrap = $('tiles'); const key = S.tiles.join(',') + '|' + S.round;
+  if(key !== lastTilesKey || flip){
+    wrap.innerHTML = '';
+    for(let i=0;i<n;i++){
+      const d = document.createElement('div'); const v = S.tiles[i];
+      d.className = 'tilecard' + (v===undefined ? ' empty' : '') + (S.bigFlags[i] ? ' big' : '') + (v!==undefined && flip ? ' flip' : '');
+      d.style.animationDelay = (i*0.08)+'s'; d.textContent = v===undefined ? '?' : fmtNum(v); wrap.appendChild(d);
+    }
+    lastTilesKey = key;
+  }
+  $('picker').hidden = S.phase !== 'picking';
+  $('pickBig').disabled = S.phase==='picking' && S.pickPool && !S.pickPool.big.length;
+  $('tV').textContent = S.targets.v === null ? '—' : fmtNum(S.targets.v);
+  $('tT').textContent = S.targets.t === null ? '—' : fmtNum(S.targets.t);
+  $('cardV').hidden = !useV(); $('cardT').hidden = !useT(); $('targets').classList.toggle('one', cfg.objs !== 'dos');
+  $('wV').textContent = 'Verd · ' + rangeName(+cfg.gMin, +cfg.gMax); $('wT').textContent = 'Taronja · ' + rangeName(+cfg.tMin, +cfg.tMax);
+  renderChips(); $('signNote').hidden = ints() || cfg.sign === 'pos'; $('c-sign').disabled = !ints();
+  // controls
+  $('startBtn').disabled = !(S.phase==='ready' || S.phase==='running' || S.phase==='paused');
+  $('startBtn').textContent = S.phase==='running' ? 'Atura' : (S.phase==='paused' ? 'Continua' : 'Comença');
+  $('addBtn').disabled = !(S.phase==='running' || S.phase==='paused');
+  $('newBtn').disabled = (S.phase==='running' || S.phase==='paused'); $('newBtn2').disabled = $('newBtn').disabled;
+  $('endBtn').disabled = !(S.phase==='running' || S.phase==='paused');
+  renderClock(); renderTeams(); renderResults(); renderRace();
+  $('ruleNat').hidden = ints(); $('ruleRace').hidden = !cfg.race; renderRules();
+}
+function mmss(s){ return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0'); }
+function renderClock(){
+  const C = 2*Math.PI*52; const p = $('prog'); p.style.strokeDasharray = C;
+  const frac = S.total ? S.left / S.total : 1; p.style.strokeDashoffset = C * (1 - frac);
+  $('time').textContent = mmss(S.left);
+  $('ring').classList.toggle('low', S.phase==='running' && S.left <= 10);
+}
+function checker(n){ const N = +cfg.teams; return n === 1 ? N : n - 1; } // la pissarra de l'esquerra; la darrera comprova la primera
+function llista(a){ return a.length < 2 ? String(a[0]) : a.slice(0,-1).join(', ') + ' i ' + a[a.length-1]; }
+function renderRules(){
+  const T = +cfg.padSecs; $('rulePad').textContent = T ? 'Teniu ' + T + ' segons per desar; si se us acaben, torneu-hi quan us toqui. ' : '';
+  $('ruleEx').hidden = !cfg.chkEx;
+  const p = (n) => n > 0 ? '+' + n : '0';
+  let h = '';
+  if(cfg.race){
+    h = '<h3>Quantes caselles avança el camell en una ronda</h3><table class="ptable"><thead><tr><th></th><th>Exacte</th><th>A prop</th><th>Una mica lluny</th></tr></thead><tbody>' +
+      '<tr><th>Taronja</th><td>'+p(+cfg.tEx)+'</td><td>a '+cfg.t5D+' o menys: '+p(+cfg.t5)+'</td><td>a '+cfg.t10D+' o menys: '+p(+cfg.t10)+'</td></tr>' +
+      '<tr><th>Verd</th><td>'+p(+cfg.gEx)+'</td><td>a '+cfg.gNearD+' o menys: '+p(+cfg.gNear)+'</td><td>—</td></tr></tbody></table>' +
+      '<ul class="help"><li><b>El millor de la ronda</b> avança '+cfg.bonus+' casella'+(+cfg.bonus===1?'':'s')+' de més: és el més a prop del taronja; si ningú no avança amb el taronja, el més a prop del verd. Si n\'hi ha dos d\'iguals, el que s\'ha desat primer.</li>' +
+      '<li>No avança: qui no desa res, qui es queda més lluny, i qui té un error o no té les operacions a la pissarra.</li><li>Un resultat lluny no fa tirar enrere el camell.</li><li>El professor pot treure o afegir caselles a una pissarra, i diu per què.</li></ul>';
+  }
+  $('ptWrap').innerHTML = h;
+}
+function ordinal(n){ return n===1?'1r':n===2?'2n':n===3?'3r':n===4?'4t':n+'è'; }
+function renderTeams(){
+  const t = $('teams'); t.innerHTML = ''; t.classList.toggle('locked', S.phase !== 'running');
+  for(let i=1;i<=+cfg.teams;i++){
+    const r = S.regs.find(x=>x.team===i);
+    const b = document.createElement('button'); b.type='button';
+    b.className = 'team' + (r ? ' reg-' + r.col : ''); b.style.setProperty('--tc', tc(i));
+    const shown = r && (!cfg.hide || S.phase==='ended');
+    b.innerHTML = '<span class="n">'+i+'</span><span class="s">'+(r ? (shown ? fmtNum(r.value) : (r.col==='v'?'verd':'taronja')) : 'pissarra')+'</span>' + (r ? '<span class="ord">'+ordinal(r.order)+'</span>' : '');
+    b.setAttribute('aria-label', 'Pissarra ' + i + (r ? ', desada' : ''));
+    b.addEventListener('click', ()=>openPad(i));
+    t.appendChild(b);
+  }
+}
+function renderResults(){
+  const box = $('results'); box.innerHTML = '';
+  if(S.phase !== 'ended'){ box.innerHTML = '<p class="msg">Els resultats apareixen quan s\'acaba el temps.</p>'; $('applyBtn').hidden = true; $('solBtn').hidden = true; $('resMsg').textContent=''; return; }
+  const {m, best} = points();
+  ['t','v'].filter(col=>S.targets[col]!==null).forEach(col=>{
+    const ok = r => r.valid === false ? 0 : 1;
+    const regs = S.regs.filter(r=>r.col===col).sort((a,b)=>(ok(b)-ok(a)) || dist(a)-dist(b) || a.order-b.order);
+    const div = document.createElement('div'); div.className = 'rcol ' + col;
+    let h = '<h3><span>'+(col==='t'?'Taronja':'Verd')+'</span><span>'+fmtNum(S.targets[col])+'</span></h3>';
+    if(!regs.length){ h += '<p class="msg">Cap equip.</p>'; }
+    else {
+      h += '<div style="overflow-x:auto"><table><thead><tr><th>Ordre</th><th>Pissarra</th><th>Resultat</th><th>Distància</th><th>Ho comprova</th>'+(cfg.race?'<th>Caselles</th>':'')+'<th>Comprovat</th></tr></thead><tbody>';
+      regs.forEach(r=>{
+        const isBest = best && best.team===r.team;
+        const pend = r.valid === null, bad = r.valid === false, ck = checker(r.team);
+        h += '<tr class="'+(bad?'invalid':'')+'"><td>'+ordinal(r.order)+'</td><td><span class="dot" style="--tc:'+tc(r.team)+'"></span>'+r.team+'</td><td>'+fmtNum(r.value)+'</td><td>'+(dist(r)===0?'exacte':dist(r))+'</td>'+
+          '<td class="keep">'+(pend ? 'professor' : '<span class="dot" style="--tc:'+tc(ck)+'"></span>'+ck)+'</td>'+
+          (cfg.race ? '<td class="keep">'+(!bad ? '<span class="pill'+(isBest?' best':'')+'">+'+(m.get(r.team)||0)+(isBest?' · millor':'')+'</span>' : '—')+'</td>' : '')+
+          '<td class="keep"><button class="chk '+(pend?'pend':bad?'no':'ok')+'" data-team="'+r.team+'"'+(S.applied?' disabled':'')+'>'+(pend?'? pendent':bad?'✗ no':'✓ bé')+'</button></td></tr>';
+      });
+      h += '</tbody></table></div>';
+    }
+    div.innerHTML = h; box.appendChild(div);
+  });
+  if(S.showSol){
+    const s = document.createElement('div'); s.className = 'sol';
+    s.innerHTML = ['t','v'].filter(col=>S.targets[col]!==null).map(col=>'<div><div class="label">Una manera d\'arribar al '+(col==='t'?'taronja':'verd')+' ('+fmtNum(S.targets[col])+')</div><ol>'+(S.sols[col]||[]).map(st=>'<li>'+fmtStep(st)+'</li>').join('')+'</ol></div>').join('');
+    box.appendChild(s);
+  }
+  // Un exacte pendent passa a «✓ bé» amb un toc; després alterna entre bé i no
+  box.querySelectorAll('.chk').forEach(b=>b.addEventListener('click', ()=>{ if(S.applied) return; const r = S.regs.find(x=>x.team===+b.dataset.team); r.valid = r.valid === null ? true : !r.valid; renderResults(); }));
+  const none = []; for(let i=1;i<=+cfg.teams;i++) if(!S.regs.some(r=>r.team===i)) none.push(i);
+  const pend = S.regs.filter(r=>r.valid===null).map(r=>r.team);
+  $('resMsg').textContent = (pend.length ? 'Exactes per comprovar: ' + llista(pend) + '. ' : '') + (none.length ? 'Sense resultat: ' + llista(none) + '. ' : '') + 'Si hi ha un error o no hi ha operacions, premeu «✓ bé» per passar-lo a «✗ no».';
+  $('solBtn').hidden = false; $('solBtn').textContent = S.showSol ? 'Amaga la solució' : 'Ensenya una solució';
+  $('applyBtn').hidden = !cfg.race; $('applyBtn').disabled = S.applied || pend.length > 0; $('applyBtn').textContent = S.applied ? 'Camells moguts' : 'Mou els camells';
+}
+const CAMEL = '<svg class="camel" viewBox="0 0 68 48" aria-hidden="true"><g fill="currentColor"><path d="M10 30 C10 22 16 18 22 18 C24 9 32 9 34 17 C38 13 44 15 46 22 L50 24 C52 18 52 12 55 9 L62 8 C65 8 66 11 64 13 L58 14 C57 20 56 26 52 31 C46 35 22 36 10 30 Z"/><rect x="16" y="30" width="4" height="16" rx="2"/><rect x="23" y="31" width="4" height="15" rx="2"/><rect x="40" y="31" width="4" height="15" rx="2"/><rect x="47" y="29" width="4" height="17" rx="2"/><path d="M10 26 L5 34 L7 35 L11 29 Z"/></g><circle cx="30" cy="25" r="7" fill="var(--surface)"/><text x="30" y="28.6" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)" font-family="Quicksand, sans-serif">#</text></svg>';
+function renderRace(){
+  fitRace(); const r = $('race'); const L = +cfg.track; r.innerHTML = '';
+  r.style.setProperty('--cell', 'calc((100% - 12px) / ' + L + ')');
+  const max = Math.max(...S.race.pos);
+  const anyAdj = S.race.adj.some(a=>a);
+  r.classList.toggle('adjusting', adjusting); r.style.setProperty('--ptsw', adjusting ? '210px' : (anyAdj ? '140px' : '64px'));
+  for(let i=0;i<+cfg.teams;i++){
+    const pos = S.race.pos[i]||0, win = pos >= L;
+    const lane = document.createElement('div'); lane.className = 'lane' + (win ? ' win' : ''); lane.style.setProperty('--tc', tc(i+1));
+    lane.innerHTML = '<span class="ln"><i></i>'+(i+1)+'</span><div class="strip" style="--cell:calc((100% - 12px) / '+L+')"><div class="finish"></div>'+CAMEL.replace('>#<','>'+(i+1)+'<')+'</div><span class="pts">'+(adjusting ? '<button type="button" class="adjb" data-i="'+i+'" data-d="-1" aria-label="Treu una casella a la pissarra '+(i+1)+'"'+(pos<=0?' disabled':'')+'>−</button>' : '')+
+      '<span class="pn">'+pos+'</span>'+(adjusting ? '<button type="button" class="adjb" data-i="'+i+'" data-d="1" aria-label="Afegeix una casella a la pissarra '+(i+1)+'"'+(pos>=L?' disabled':'')+'>+</button>' : '')+
+      (S.race.last[i] ? '<span class="plus">+'+S.race.last[i]+'</span>' : '')+
+      (S.race.adj[i] ? '<span class="adj">ajust '+(S.race.adj[i]>0?'+':'−')+Math.abs(S.race.adj[i])+'</span>' : '')+'</span>';
+    r.appendChild(lane);
+    const c = lane.querySelector('.camel');
+    requestAnimationFrame(()=>{ const strip = lane.querySelector('.strip'); const w = strip.clientWidth - 12 - c.clientWidth; c.style.left = Math.max(0, w * pos / L) + 'px'; });
+  }
+  r.querySelectorAll('.adjb').forEach(b=>b.addEventListener('click', ()=>adjust(+b.dataset.i, +b.dataset.d)));
+  const winners = S.race.pos.map((p,i)=>p>=L?i+1:0).filter(Boolean);
+  $('banner').textContent = winners.length ? (winners.length===1 ? 'La pissarra ' + winners[0] + ' arriba a l\'oasi!' : 'Arriben a l\'oasi: ' + winners.join(', ')) : '';
+  $('raceInfo').textContent = 'Oasi a ' + L + ' caselles · ronda ' + S.round + (max ? ' · el primer camell és a ' + (L - max) + ' de l\'oasi' : '');
+}
+window.addEventListener('resize', ()=>{ if(!$('v-cursa').hidden) renderRace(); });
+
+// ---------- Vistes ----------
+function show(v){
+  if(v !== 'cursa' && adjusting) setAdjusting(false); // el mode d'ajust no queda obert en una pantalla tàctil
+  ['ronda','resultats','cursa','com','configura'].forEach(x=>$('v-'+x).hidden = x!==v);
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed', t.dataset.view===v));
+  if(v==='cursa') renderRace();
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click', ()=>show(t.dataset.view)));
+
+// ---------- Configuració ----------
+const FIELDS = ['teams','secs','nTiles','nBig','pick','mode','negTiles','sign','objs','fons','opP','opM','opX','opD','gMin','gMax','gSteps','tMin','tMax','tSteps','hide','vol','race','track','gEx','gNearD','gNear','tEx','t5D','t5','t10D','t10','bonus','padSecs','tick','chkEx'];
+function loadForm(){ FIELDS.forEach(f=>{ const el = $('c-'+f); if(!el) return; if(el.type==='checkbox') el.checked = !!cfg[f]; else el.value = cfg[f]; }); }
+function readField(f){ const el = $('c-'+f); if(el.type==='checkbox') return el.checked; if(el.type==='number'){ const n = parseInt(el.value,10); if(isNaN(n)) return cfg[f]; const lo = el.min!==''?+el.min:-Infinity, hi = el.max!==''?+el.max:Infinity; return Math.max(lo, Math.min(hi, n)); } return el.value; }
+FIELDS.forEach(f=>{ const el = $('c-'+f); if(!el) return; el.addEventListener('change', ()=>{
+  cfg[f] = readField(f); if(el.type==='number') el.value = cfg[f];
+  if(f==='mode' && cfg.mode==='int' && cfg.gMin>1){ /* res */ }
+  store.set('cfg', cfg); fitRace(); if(f==='fons') applyFons();
+  if(f==='mode' && cfg.mode==='nat' && cfg.sign!=='pos'){ setMsg('Amb naturals, els objectius són positius. Per fer-los negatius, trieu «Nombres: enters».', true); }
+  if(f==='secs' && (S.phase==='idle'||S.phase==='ready')){ S.total = S.left = +cfg.secs; }
+  if((f==='objs'||f==='sign'||f==='mode') && S.phase==='ready'){ setMsg('Heu canviat els objectius: premeu «Nova ronda» perquè s\'apliquin.', true); }
+  if(f==='nTiles' && S.phase==='picking'){ setMsg('Heu canviat el nombre de fitxes: premeu «Nova ronda».', true); }
+  render();
+}); });
+$('c-prova').addEventListener('click', ()=>{ audioOn(); const v = cfg.vol; if(v==='cap'){ cfg.vol='fort'; chime(); cfg.vol=v; } else chime(); });
+$('resetRace').addEventListener('click', ()=>{ $('resetConfirm').hidden = false; });
+$('resetNo').addEventListener('click', ()=>{ $('resetConfirm').hidden = true; });
+$('resetYes').addEventListener('click', ()=>{ S.race = {pos:[], last:[], adj:[]}; fitRace(); saveRace(); S.round = 0; $('resetConfirm').hidden = true; render(); show('cursa'); });
+
+// ---------- Botons ----------
+$('newBtn').addEventListener('click', newRound);
+$('newBtn2').addEventListener('click', ()=>{ if(adjusting) setAdjusting(false); newRound(); });
+$('adjBtn').addEventListener('click', ()=>setAdjusting(!adjusting));
+$('startBtn').addEventListener('click', ()=>{ if(S.phase==='running') pauseTimer(); else startTimer(); });
+$('addBtn').addEventListener('click', addTime);
+$('endBtn').addEventListener('click', endTime);
+$('pickSmall').addEventListener('click', ()=>pick(false));
+$('pickBig').addEventListener('click', ()=>pick(true));
+$('padV').addEventListener('click', ()=>{ pad.col='v'; renderPad(); });
+$('padT').addEventListener('click', ()=>{ pad.col='t'; renderPad(); });
+$('padCancel').addEventListener('click', closePad);
+$('padOk').addEventListener('click', ()=>{ pad.ok = !pad.ok; renderPad(); });
+$('padSave').addEventListener('click', savePad);
+$('solBtn').addEventListener('click', ()=>{ S.showSol = !S.showSol; renderResults(); });
+$('applyBtn').addEventListener('click', applyRace);
+$('fsBtn').addEventListener('click', ()=>{ try{ if(document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(()=>{}); }catch(e){} });
+document.addEventListener('keydown', e=>{
+  if(e.target.closest && e.target.closest('input,select')) return;
+  if(!$('pad').hidden){
+    if(/^\d$/.test(e.key)) padKey(e.key); else if(e.key==='Backspace') padKey('⌫'); else if(e.key==='-') padKey('±');
+    else if(e.key==='Enter') savePad(); else if(e.key==='Escape') closePad();
+    else if(e.key==='v'||e.key==='V'){ pad.col='v'; renderPad(); } else if(e.key==='t'||e.key==='T'){ pad.col='t'; renderPad(); }
+    else if(e.key==='o'||e.key==='O'){ pad.ok = !pad.ok; renderPad(); }
+    return;
+  }
+  if(e.key===' '){ e.preventDefault(); if(S.phase==='running') pauseTimer(); else startTimer(); }
+  else if((e.key==='n'||e.key==='N') && !(S.phase==='running'||S.phase==='paused')) newRound();
+});
+
+function rangeName(lo, hi){
+  const sg = !ints() || cfg.sign === 'pos' ? '' : cfg.sign === 'neg' ? 'negatiu, ' : 'amb signe, ';
+  if(lo >= 10 && hi <= 99) return sg + 'dues xifres';
+  if(lo >= 100 && hi <= 999) return sg + 'tres xifres';
+  if(lo >= 1 && hi <= 9) return sg + 'una xifra';
+  return sg + 'del ' + lo + ' al ' + hi;
+}
+// Temps de la ronda, a la vista: es pot canviar abans de començar
+const SECS = [60, 90, 120, 150, 180];
+function renderChips(){
+  const box = $('secsChips'); const lock = S.phase==='running' || S.phase==='paused';
+  box.innerHTML = '<span class="lbl">Temps</span>' + SECS.map(x=>'<button type="button" class="chip" data-s="'+x+'" aria-pressed="'+(+cfg.secs===x)+'"'+(lock?' disabled':'')+'>'+mmss(x)+'</button>').join('');
+  box.querySelectorAll('.chip').forEach(b=>b.addEventListener('click', ()=>{ cfg.secs = +b.dataset.s; store.set('cfg', cfg); $('c-secs').value = cfg.secs; if(!(S.phase==='running'||S.phase==='paused')){ S.total = S.left = cfg.secs; } render(); }));
+}
+const isDark = () => cfg.fons === 'fosc' || (cfg.fons === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+function applyFons(){
+  const f = cfg.fons || 'clar'; const r = document.documentElement;
+  r.dataset.modo = f; r.dataset.theme = isDark() ? 'dark' : 'light';
+  const b = $('modeBtn'); if(b) b.textContent = isDark() ? 'Mode clar' : 'Mode fosc';
+}
+$('modeBtn').addEventListener('click', ()=>{ cfg.fons = isDark() ? 'clar' : 'fosc'; store.set('cfg', cfg); $('c-fons').value = cfg.fons; applyFons(); if(!$('v-cursa').hidden) renderRace(); });
+try{ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ()=>{ if(cfg.fons === 'auto') applyFons(); }); }catch(e){}
+applyFons();
+loadForm(); render();
+</script>
+
+</body>
+</html>
