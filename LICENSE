@@ -1,21 +1,25 @@
-MIT License
+Xifres i camells
+© 2026 Jacint Planas
 
-Copyright (c) 2026 Jacint Planas
+Aquesta obra (el programa index.html, la icona i la documentació) està subjecta a la
+llicència Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0 Internacional
+(CC BY-NC-SA 4.0).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Resum en català:  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca
+Text legal:       https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Podeu fer-la servir, copiar-la, compartir-la i adaptar-la, amb aquestes condicions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- Reconeixement: heu de citar l'autor (Jacint Planas), enllaçar la llicència i dir si
+  hi heu fet canvis.
+- NoComercial: no podeu fer-la servir amb finalitats comercials.
+- CompartirIgual: si l'adapteu, heu de difondre la vostra versió amb aquesta mateixa
+  llicència.
+
+El programa s'ha fet amb l'ajuda de Claude (Anthropic).
+
+---
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License (CC BY-NC-SA 4.0).
+To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/

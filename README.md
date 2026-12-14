@@ -24,4 +24,5 @@ Un joc de càlcul per a l'aula, inspirat en la part de xifres del concurs «Xifr
 - Disseny i ús d'aula: Jacint Planas.
 - Programa fet amb l'ajuda de Claude (Anthropic).
 - Icona: original, feta per a aquest applet amb l'ajuda de Claude (`icona.svg`).
-- Es pot fer servir, modificar i compartir lliurement, mantenint aquesta nota d'autoria: llicència MIT (fitxer `LICENSE`).
+
+**© 2026 Jacint Planas.** Llicència [Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca): el podeu fer servir, compartir i adaptar **citant l'autor**, **sense finalitats comercials** i, si l'adapteu, **amb aquesta mateixa llicència**. Vegeu el fitxer `LICENSE`.
